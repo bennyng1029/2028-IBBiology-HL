@@ -198,7 +198,7 @@
     ),
     examBadge: L("Exam", "試験", "考試", "시험"),
     decReject: L("χ² ≥ 3.841 · Reject H₀", "χ² ≥ 3.841 · H₀ 棄却", "χ² ≥ 3.841 · 拒絕 H₀", "χ² ≥ 3.841 · H₀ 기각"),
-    decAccept: L("χ² < 3.841 · Accept H₀", "χ² < 3.841 · H₀ 受容", "χ² < 3.841 · 接受 H₀", "χ² < 3.841 · H₀ 수용")
+    decAccept: L("χ² < 3.841 · Do not reject H₀", "χ² < 3.841 · H₀ を棄却しない", "χ² < 3.841 · 不拒絕 H₀", "χ² < 3.841 · H₀ 기각 안 함")
   };
 
   var PRESETS = {
@@ -939,7 +939,7 @@
       /* Critical value 3.841 threshold line */
       var yCrit = yBar(3.841);
       s += '<line x1="' + bL + '" y1="' + yCrit.toFixed(1) + '" x2="' + bR + '" y2="' + yCrit.toFixed(1) + '" stroke="var(--warn)" stroke-width="2.2" stroke-dasharray="5 3"/>';
-      var critTextY = (bB - yCrit < 18) ? yCrit - 5 : (Math.abs(yCrit - (res.valid ? yBar(chiVal) : 0)) < 14 ? yCrit - 5 : yCrit - 5);
+      var critTextY = (bB - yCrit < 18) ? yCrit - 5 : (Math.abs(yCrit - (res.valid ? yBar(chiVal) : 0)) < 14 ? yCrit + 13 : yCrit - 5);
       s += '<text x="' + (bR - 2) + '" y="' + critTextY.toFixed(1) + '" text-anchor="end" font-size="11.5" font-weight="700" style="fill:var(--warn)">' + esc(t(T.critLbl)) + '</text>';
 
       /* Decision label below bar */

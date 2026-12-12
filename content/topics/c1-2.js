@@ -1245,9 +1245,9 @@
         items: [
           L("Reduced NAD transfers high-energy electrons to the electron transport chain on the cristae.", "還元型 NAD がクリステ上の電子伝達系に高エネルギー電子を渡す。", "還原態 NAD 把高能電子傳遞至嵴上的電子傳遞鏈。"),
           L("Energy from electron flow pumps H<sup>+</sup> ions from the matrix into the intermembrane space.", "電子の流れのエネルギーで H<sup>+</sup> イオンがマトリックスから膜間腔へ汲み出される。", "電子流動的能量把 H<sup>+</sup> 離子從基質泵入膜間腔。"),
+          L("Oxygen accepts electrons and H<sup>+</sup> at the end of the chain to form water.", "連鎖の最後で酸素が電子と H<sup>+</sup> を受け取り、水をつくる。", "鏈末端的氧接收電子和 H<sup>+</sup> 以形成水。"),
           L("A steep electrochemical proton gradient builds up across the inner mitochondrial membrane.", "内膜をはさんで急な電気化学的プロトン勾配が形成される。", "在線粒體內膜兩側建立陡峭的電化學質子梯度。"),
-          L("H<sup>+</sup> ions diffuse back into the matrix through ATP synthase, driving ATP synthesis.", "H<sup>+</sup> イオンが ATP 合成酵素を通ってマトリックスへ拡散し、ATP 合成を駆動する。", "H<sup>+</sup> 離子經 ATP 合成酶擴散回基質，驅動 ATP 合成。"),
-          L("Oxygen accepts electrons and H<sup>+</sup> at the end of the chain to form water.", "連鎖の最後で酸素が電子と H<sup>+</sup> を受け取り、水をつくる。", "鏈末端的氧接收電子和 H<sup>+</sup> 以形成水。")
+          L("H<sup>+</sup> ions diffuse back into the matrix through ATP synthase, driving ATP synthesis.", "H<sup>+</sup> イオンが ATP 合成酵素を通ってマトリックスへ拡散し、ATP 合成を駆動する。", "H<sup>+</sup> 離子經 ATP 合成酶擴散回基質，驅動 ATP 合成。")
         ],
         explanation: L(
           "Reduced NAD supplies electrons to the ETC; electron flow pumps H⁺ to form a gradient; chemiosmosis through ATP synthase makes ATP; oxygen removes spent electrons and H⁺ as water so the chain keeps flowing.",

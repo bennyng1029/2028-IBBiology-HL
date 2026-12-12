@@ -154,18 +154,18 @@
       "<strong>カロテン (Rf ≈ 0.92):</strong> 最も極性が低い炭化水素で、非極性溶媒によく溶け、溶媒前線のすぐ近くまで移動します。",
       "<strong>胡蘿蔔素 (Rf ≈ 0.92)：</strong>極性最低的碳氫化合物，最易溶於非極性溶劑，因此移動得最接近溶劑前沿。",
       "<strong>카로틴 (Rf ≈ 0.92):</strong> 극성이 가장 낮은 탄화수소로, 비극성 용매에 가장 잘 녹아 용매 전선 바로 아래까지 이동한다."),
-    bandDescChlA: L("<strong>Chlorophyll a (Rf ≈ 0.65):</strong> Moderately non-polar (methyl –CH₃ side group); travels further than chlorophyll b.",
-      "<strong>クロロフィル a (Rf ≈ 0.65):</strong> クロロフィル b より極性がやや低く（メチル基 –CH₃）、より遠くへ移動します。",
-      "<strong>葉綠素 a (Rf ≈ 0.65)：</strong>極性較葉綠素 b 低 (含甲基 –CH₃)，在色層分析中移動得較葉綠素 b 遠。",
-      "<strong>엽록소 a (Rf ≈ 0.65):</strong> 메틸기(–CH₃) 때문에 엽록소 b보다 극성이 작아 더 멀리 이동한다."),
-    bandDescChlB: L("<strong>Chlorophyll b (Rf ≈ 0.45):</strong> Contains a polar aldehyde (–CHO) group, increasing adsorption to the polar stationary phase.",
-      "<strong>クロロフィル b (Rf ≈ 0.45):</strong> 極性の高いアルデヒド基 (–CHO) を持つため、固定相に強く吸着され移動距離が短くなります。",
-      "<strong>葉綠素 b (Rf ≈ 0.45)：</strong>含有極性醛基 (–CHO)，較容易吸附在極性固定相上，移動距離較短。",
-      "<strong>엽록소 b (Rf ≈ 0.45):</strong> 극성 알데하이드기(–CHO)가 있어 정지상에 더 강하게 흡착되므로 이동 거리가 짧다."),
-    bandDescXan: L("<strong>Xanthophyll (Rf ≈ 0.28):</strong> Hydroxyl (–OH) groups form hydrogen bonds with the polar stationary phase (silica/cellulose), so it moves slowest in non-polar solvent.",
-      "<strong>キサントフィル (Rf ≈ 0.28):</strong> ヒドロキシ基 (–OH) が固定相と水素結合を作るため、移動が最も遅くなります。",
-      "<strong>葉黃素 (Rf ≈ 0.28)：</strong>羥基 (–OH) 與極性固定相形成氫鍵，吸附最強，所以在色層分析條上移動最慢。",
-      "<strong>잔토필 (Rf ≈ 0.28):</strong> 하이드록시기(–OH)가 정지상과 수소 결합을 형성하므로 가장 느리게 이동한다."),
+    bandDescChlA: L("<strong>Chlorophyll a (Rf ≈ 0.58):</strong> Moderately non-polar (methyl –CH₃ side group); travels further than chlorophyll b.",
+      "<strong>クロロフィル a (Rf ≈ 0.58):</strong> クロロフィル b より極性がやや低く（メチル基 –CH₃）、より遠くへ移動します。",
+      "<strong>葉綠素 a (Rf ≈ 0.58)：</strong>極性較葉綠素 b 低 (含甲基 –CH₃)，在色層分析中移動得較葉綠素 b 遠。",
+      "<strong>엽록소 a (Rf ≈ 0.58):</strong> 메틸기(–CH₃) 때문에 엽록소 b보다 극성이 작아 더 멀리 이동한다."),
+    bandDescChlB: L("<strong>Chlorophyll b (Rf ≈ 0.40):</strong> Contains a polar aldehyde (–CHO) group, increasing adsorption to the polar stationary phase so it travels slowest.",
+      "<strong>クロロフィル b (Rf ≈ 0.40):</strong> 極性の高いアルデヒド基 (–CHO) を持つため固定相に最も強く吸着され、移動が最も遅くなります。",
+      "<strong>葉綠素 b (Rf ≈ 0.40)：</strong>含有極性醛基 (–CHO)，最容易吸附在極性固定相上，移動距離最短。",
+      "<strong>엽록소 b (Rf ≈ 0.40):</strong> 극성 알데하이드기(–CHO)가 있어 정지상에 가장 강하게 흡착되므로 가장 느리게 이동한다."),
+    bandDescXan: L("<strong>Xanthophyll (Rf ≈ 0.75):</strong> Slightly more polar than carotene due to oxygen-containing groups, so it travels below carotene but above chlorophyll a.",
+      "<strong>キサントフィル (Rf ≈ 0.75):</strong> 酸素を含む基によりカロテンよりやや極性が高く、カロテンの下・クロロフィル a の上に分離されます。",
+      "<strong>葉黃素 (Rf ≈ 0.75)：</strong>含氧基團使其極性略高於胡蘿蔔素，因此位於胡蘿蔔素之下、葉綠素 a 之上。",
+      "<strong>잔토필 (Rf ≈ 0.75):</strong> 산소 포함 작용기 때문에 카로틴보다 극성이 약간 높아 카로틴 아래, 엽록소 a 위쪽에 위치한다."),
     bandDescManual: L("Move the ruler over any band (or click a band button) to measure its distance from the pencil origin line and verify that Rf stays constant when the solvent front changes.",
       "定規をいずれかのバンドに合わせる（またはボタンを押す）と、鉛筆で引いた原点からの距離を測れ、溶媒前線が変わっても Rf 値が一定になることを確認できます。",
       "移動標尺到任何一條色素帶上（或按色素按鈕），即可量度它從鉛筆原點線移動的距離，並驗證溶劑前沿改變時 Rf 值保持不變。",
@@ -221,6 +221,10 @@
       "<strong>温度が限定要因:</strong> 分子の運動エネルギーが低く、酵素と基質の衝突が遅くなっています。最適温度 (~29 °C) へ近づけると上限が上がります。",
       "<strong>溫度是限制因子：</strong>低溫令分子動能較低，減慢酶與受質碰撞（特別是 Rubisco）。把溫度升近約 29 °C 可提高平台上限。",
       "<strong>온도가 제한 요인:</strong> 낮은 운동 에너지로 효소–기질 충돌이 느리다. 최적 온도(~29 °C) 쪽으로 높이면 최대 속도가 올라간다."),
+    limTempHigh: L("<strong>Above optimal temperature (~29 °C):</strong> Excess thermal agitation is beginning to distort enzyme active sites (especially Rubisco), lowering the rate. Cooling back toward ~29 °C restores maximum activity.",
+      "<strong>最適温度 (~29 °C) を超過:</strong> 過度な熱振動により酵素（特にルビスコ）の立体構造が歪み始め、速度が低下しています。約 29 °C へ戻すと最大速度が回復します。",
+      "<strong>高於最適溫度 (~29 °C)：</strong>過高熱能開始使酶（尤其是 Rubisco）活性部位變形，令速率下降。降溫至約 29 °C 可恢復最高速率。",
+      "<strong>최적 온도(~29 °C) 초과:</strong> 과도한 열진동으로 효소(특히 루비스코)의 활성 부위가 변형되기 시작해 속도가 떨어진다. ~29 °C로 낮추면 최대 활성이 회복된다."),
     limOpt: L("<strong>Near maximum capacity:</strong> Light, CO₂ (enriched), and temperature (~29 °C) are all close to optimal — rate approaches the reference maximum.",
       "<strong>ほぼ最大能力:</strong> 光・CO₂・温度がいずれも最適に近く、光合成速度は基準曲線の上限付近です。",
       "<strong>接近最高速率：</strong>光照、CO₂ 與溫度均接近最適水平，速率貼近參考曲線的上限。",
@@ -370,10 +374,10 @@
   }
 
   var BANDS = [
-    { id: "car", rf: 0.92, col: "var(--theme-d)", lbl: "bandCar", desc: "bandDescCar", short: "Carotene" },
-    { id: "chlA", rf: 0.65, col: "var(--accent)", lbl: "bandChlA", desc: "bandDescChlA", short: "Chl a" },
-    { id: "chlB", rf: 0.45, col: "var(--theme-c)", lbl: "bandChlB", desc: "bandDescChlB", short: "Chl b" },
-    { id: "xan", rf: 0.28, col: "var(--c-sulfur)", lbl: "bandXan", desc: "bandDescXan", short: "Xanthophyll" }
+    { id: "car", rf: 0.92, col: "var(--theme-d)", lbl: "bandCar", desc: "bandDescCar", short: L("Carotene", "カロテン", "胡蘿蔔素", "카로틴") },
+    { id: "xan", rf: 0.75, col: "var(--c-sulfur)", lbl: "bandXan", desc: "bandDescXan", short: L("Xanthophyll", "キサントフィル", "葉黃素", "잔토필") },
+    { id: "chlA", rf: 0.58, col: "var(--accent)", lbl: "bandChlA", desc: "bandDescChlA", short: L("Chl a", "Chl a", "葉綠素 a", "엽록소 a") },
+    { id: "chlB", rf: 0.40, col: "var(--theme-c)", lbl: "bandChlB", desc: "bandDescChlB", short: L("Chl b", "Chl b", "葉綠素 b", "엽록소 b") }
   ];
 
   var WL_BANDS = [
@@ -878,7 +882,7 @@
           x: 126, width: 76, height: 14, rx: 7,
           fill: b.col, "fill-opacity": "0.88", stroke: "var(--ink)", "stroke-width": "1"
         });
-        var elLbl = sv("text", { x: 164, "text-anchor": "middle", class: "ps-bold", text: b.short });
+        var elLbl = sv("text", { x: 164, "text-anchor": "middle", class: "ps-bold", text: t(b.short) });
         elLbl.setAttribute("style", "font-size:11.5px;fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:3px;stroke-linejoin:round");
         g.appendChild(elBand);
         g.appendChild(elLbl);
@@ -1027,8 +1031,8 @@
         svgCalcLine1.textContent = "d  = " + f1(t0Ruler).toFixed(1) + " mm";
         svgCalcLine2.textContent = "sf = " + t0Sf.toFixed(1) + " mm";
         svgCalcRes.textContent = "Rf = " + f2(rfCalc);
-        svgBandHit.textContent = hit ? hit.short : "—";
-        svgBandSub.textContent = hit ? ("Rf ≈ " + hit.rf.toFixed(2)) : (t0Ruler === 0 ? "Origin" : "");
+        svgBandHit.textContent = hit ? t(hit.short) : "—";
+        svgBandSub.textContent = hit ? ("Rf ≈ " + hit.rf.toFixed(2)) : (t0Ruler === 0 ? t(T.origin) : "");
 
         rfBox.innerHTML =
           t(T.rfDist) + ": <b>" + f1(t0Ruler).toFixed(1) + " mm</b> ÷ " +
@@ -1329,7 +1333,7 @@
           var fl = curRateObj.fl, fc = curRateObj.fc, ft = curRateObj.ft;
           if (fl <= fc && fl <= ft && fl < 0.92) msgKey = "limLight";
           else if (fc <= ft && fc < 0.92) msgKey = "limCo2";
-          else if (ft < 0.94) msgKey = "limTemp";
+          else if (ft < 0.94) msgKey = (t1Temp > 29 ? "limTempHigh" : "limTemp");
           else { msgKey = "limOpt"; cls = "ps-status is-good"; }
         }
         statusEl.className = cls;

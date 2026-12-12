@@ -160,7 +160,7 @@ IB.addKo({
 "Parasitism (+ / −)": "기생 (+ / −)",
 "A tapeworm living in a pig's intestine and absorbing digested food.": "돼지 장 속에 살며 소화된 양분을 흡수하는 촌충.",
 "Pathogenicity (+ / −)": "병원성 (+ / −)",
-"The fungus Phytophthora infestans infecting potato leaves and causing blight.": "감자 잎에 감염하여 역병을 일으키는 균류 Phytophthora infestans.",
+"The oomycete (water mould) Phytophthora infestans infecting potato leaves and causing blight.": "감자 잎에 감염하여 역병을 일으키는 난균류(원생생물) Phytophthora infestans.",
 "Interspecific competition (− / −)": "종간 경쟁 (− / −)",
 "Two barnacle species crowding each other for attachment space on a rocky shore.": "바위 해안에서 붙을 자리를 두고 서로 밀어내는 두 따개비 종.",
 "Herbivores feed on living plants/algae; parasites live on or in a host taking nutrients; pathogens cause infectious disease; interspecific competitors both suffer reduced resource access.": "초식 동물은 살아 있는 식물이나 조류를 먹고, 기생 생물은 숙주의 몸 위나 안에서 양분을 빼앗으며, 병원체는 감염병을 일으키고, 종간 경쟁자는 둘 다 자원 이용이 줄어든다.",

@@ -1151,7 +1151,7 @@
         modelAnswer: L(
           "(a) (413 − 317) ÷ 60 = 1.6 ppm yr⁻¹. (b) The ~6 ppm annual sawtooth reflects seasonal changes in Northern Hemisphere forests (where most global landmass lies): in May–September photosynthesis exceeds respiration and removes CO₂, whereas in October–April photosynthesis drops after leaf fall while respiration and decomposition continue releasing CO₂. (c) The steep long-term rise is caused by human combustion of fossil fuels (coal, oil, natural gas) and deforestation releasing CO₂ faster than carbon sinks can absorb it.",
           "(a) (413 − 317) ÷ 60 = 1.6 ppm yr⁻¹。 (b) 年約 6 ppm のノコギリ波は、地球の陸地と森林の大半が集中する北半球の季節変化を反映しています。5〜9月は光合成が呼吸を上回り CO₂ が減少し、10〜4月は落葉により光合成が減る一方で呼吸と分解が続くため CO₂ が増えます。 (c) 長期的な急上昇は、人間による化石燃料（石炭・石油・天然ガス）の燃焼と森林破壊が、吸収源による吸収を上回る速さで CO₂ を放出しているためです。",
-          "(a) (413 − 317) ÷ 60 = 1.6 ppm yr⁻¹。 (b) 每年約 6 ppm 的鋸齒波動反映北半球（全球大部分陸地和森林所在）的季節變化：5 至 9 月光合作用超過呼吸作用吸收 CO<sub>2</sub>，10 至 4 月落葉後光合作用下降而呼吸與分解持續釋出 CO<sub>2</sub>。 (c) 長期急升源於人類燃燒化石燃料（煤、石油、天然氣）和毀林，以高於碳匯吸收能力的速率排放 CO<sub>2</sub>。"
+          "(a) (413 − 317) ÷ 60 = 1.6 ppm yr⁻¹。 (b) 每年約 6 ppm 的鋸齒波動反映北半球（全球大部分陸地和森林所在）的季節變化：5 至 9 月光合作用超過呼吸作用吸收 CO₂，10 至 4 月落葉後光合作用下降而呼吸與分解持續釋出 CO₂。 (c) 長期急升源於人類燃燒化石燃料（煤、石油、天然氣）和毀林，以高於碳匯吸收能力的速率排放 CO₂。"
         )
       },
 

@@ -644,7 +644,7 @@
           L("Cells → tissues → organs → body systems", "細胞 → 組織 → 器官 → 器官系", "細胞 → 組織 → 器官 → 身體系統"),
           L("Tissues → cells → organs → body systems", "組織 → 細胞 → 器官 → 器官系", "組織 → 細胞 → 器官 → 身體系統"),
           L("Cells → organs → tissues → body systems", "細胞 → 器官 → 組織 → 器官系", "細胞 → 器官 → 組織 → 身體系統"),
-          L("Organs → tissues → cells → body systems", "器官 → 組織 → 器官 → 器官系", "器官 → 組織 → 細胞 → 身體系統")
+          L("Organs → tissues → cells → body systems", "器官 → 組織 → 細胞 → 器官系", "器官 → 組織 → 細胞 → 身體系統")
         ],
         answer: 0,
         explanation: L(
@@ -1104,7 +1104,7 @@
             "(b) 乙烯同時激活成熟酶（分解細胞壁／果膠／纖維素），使果實變軟")
         ],
         modelAnswer: L(
-          "(a) Between Day 2 and Day 7, ethylene production and fruit firmness show an inverse relationship: ethylene surges from 4 to 74 nmol g⁻¹ h⁻¹ while fruit firmness falls from 68 N to 10 N. (b) Ethylene triggers positive feedback because it stimulates fruit cells to produce even more ethylene, amplifying its own concentration rapidly. At the same time, ethylene switches on genes for ripening enzymes that break down cell-wall components (such as cellulose and pectin), softening the fruit tissue.",
+          "(a) Between Day 2 and Day 7, ethylene production and fruit firmness show a negative relationship: ethylene surges from 4 to 74 nmol g⁻¹ h⁻¹ while fruit firmness falls from 68 N to 10 N. (b) Ethylene triggers positive feedback because it stimulates fruit cells to produce even more ethylene, amplifying its own concentration rapidly. At the same time, ethylene switches on genes for ripening enzymes that break down cell-wall components (such as cellulose and pectin), softening the fruit tissue.",
           "(a) 2日目から7日目にかけて、エチレン産生速度と果実の硬さは逆の関係を示す。エチレンは4から74 nmol g⁻¹ h⁻¹へ急増する一方、硬さは68 Nから10 Nへ低下する。(b) エチレンは果実細胞にさらなるエチレン合成を促すため正のフィードバックが起こり、濃度が急速に増幅される。同時にエチレンは細胞壁成分（セルロースやペクチンなど）を分解する成熟酵素の遺伝子を活性化し、果実を軟化させる。",
           "(a) 在第 2 天至第 7 天期間，乙烯產生與果實硬度呈相反變化：乙烯由 4 急升至 74 nmol g<sup>−1</sup> h<sup>−1</sup>，同時果實硬度由 68 N 降至 10 N。(b) 乙烯刺激果實細胞產生更多乙烯，透過正反饋迅速自我放大其濃度；與此同時，乙烯激活編碼成熟酶的基因，分解細胞壁成分（如纖維素和果膠），使果實組織變軟。"
         )

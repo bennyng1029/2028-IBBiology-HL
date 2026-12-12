@@ -11,7 +11,7 @@ IB.registerLab({
   },
   intro: {
     en: "Seven guided steps through enzymes, cell respiration and photosynthesis. Explore activation energy, inhibition, respirometry, chemiosmosis, pigment spectra, limiting factors and the Calvin cycle. Subtopics C1.1, C1.2 and C1.3.",
-    ja: "酵素、細胞呼吸、光合成を7つのステップで学びます。活性化エネルギー、酵素阻害、呼吸計の実験、化学滲透、色素の吸収スペクトル、限定要因、カルビン回路を順番に試せます。サブトピックC1.1、C1.2、C1.3です。",
+    ja: "酵素、細胞呼吸、光合成を7つのステップで学びます。活性化エネルギー、酵素阻害、呼吸計の実験、化学浸透、色素の吸収スペクトル、制限要因、カルビン回路を順番に試せます。サブトピックC1.1、C1.2、C1.3です。",
     zh: "以七個引導步驟探索酶、細胞呼吸和光合作用，涵蓋活化能、酶抑制、呼吸測定計實驗、化學滲透、色素光譜、限制因子和卡爾文循環。涵蓋子課題 C1.1、C1.2 和 C1.3。"
   },
   steps: [
@@ -81,7 +81,7 @@ IB.registerLab({
     {
       title: {
         en: "Electron transport chain & chemiosmosis (AHL)",
-        ja: "電子伝達系と化学滲透 (AHL)",
+        ja: "電子伝達系と化学浸透 (AHL)",
         zh: "電子傳遞鏈與化學滲透 (AHL)"
       },
       ahl: true,
@@ -123,21 +123,21 @@ IB.registerLab({
     {
       title: {
         en: "Limiting factors & CO₂ enrichment",
-        ja: "光合成の限定要因とCO₂富化実験",
+        ja: "光合成の制限要因とCO₂富化実験",
         zh: "限制因子與二氧化碳富集實驗"
       },
       ahl: false,
       refs: ["C1.3.7", "C1.3.8"],
       intro: {
         en: "<p>At any given moment, photosynthesis rate is constrained by whichever factor — light intensity, CO<sub>2</sub> concentration or temperature — is closest to its minimum value. When that limiting factor increases, rate rises until another factor plateaus the curve or excess heat denatures photosynthetic enzymes.</p>",
-        ja: "<p>光合成速度は、光強度、CO<sub>2</sub>濃度、温度のうち最も不足している要因（限定要因）によって決まります。その要因を増やすと速度は上がりますが、やがて別の要因が制限となって頭打ちになるか、高温で酵素が変性して速度が低下します。</p>",
+        ja: "<p>光合成速度は、光強度、CO<sub>2</sub>濃度、温度のうち最も不足している要因（制限要因）によって決まります。その要因を増やすと速度は上がりますが、やがて別の要因が制限となって頭打ちになるか、高温で酵素が変性して速度が低下します。</p>",
         zh: "<p>任何時刻的光合作用速率，均受光強度、CO<sub>2</sub> 濃度或溫度中最缺乏的一項因素（限制因子）所掣肘。提高該限制因子會令速率上升，直至受另一因子所限而出現平台，或因過高溫度使酶變性而下跌。</p>"
       },
       widget: "photosynthesis",
       options: { tab: 1 },
       task: {
         en: "Raise light intensity above 70% while keeping CO<sub>2</sub> low (0.04%), then increase CO<sub>2</sub> to enriched levels. Identify which factor is limiting along the steep slope versus along the plateau.",
-        ja: "CO<sub>2</sub>濃度を低い値（0.04%）に保ったまま光強度を70%以上へ上げ、次にCO<sub>2</sub>濃度を高めましょう。急上昇する部分と水平になる部分で、それぞれ何が限定要因になっているかを答えてください。",
+        ja: "CO<sub>2</sub>濃度を低い値（0.04%）に保ったまま光強度を70%以上へ上げ、次にCO<sub>2</sub>濃度を高めましょう。急上昇する部分と水平になる部分で、それぞれ何が制限要因になっているかを答えてください。",
         zh: "先把 CO<sub>2</sub> 保持在低水平（0.04%）並把光強度升至 70% 以上，再提高 CO<sub>2</sub> 至富集水平。指出斜坡上升段與平台段各自的限制因子。"
       }
     },
@@ -151,7 +151,7 @@ IB.registerLab({
       refs: ["C1.3.12", "C1.3.15", "C1.3.16", "C1.3.17", "C1.3.19"],
       intro: {
         en: "<p>Light-dependent reactions in the thylakoids generate ATP by chemiosmosis and reduce NADP<sup>+</sup> using photolysis of water at PSII. In the stroma, Rubisco fixes CO<sub>2</sub> with RuBP into GP, which ATP and reduced NADP convert into triose phosphate (TP) before ATP regenerates RuBP. Both stages depend tightly on each other.</p>",
-        ja: "<p>チラコイドでの光依存反応は、PSIIでの水の光分解と電子伝達系による化学滲透でATPと還元型NADPをつくります。ストロマではルビスコがCO<sub>2</sub>とRuBPからGPを固定し、ATPと還元型NADPを用いてTPへ還元し、さらにATPでRuBPを再生します。二つの段階は密接に依存し合っています。</p>",
+        ja: "<p>チラコイドでの光依存反応は、PSIIでの水の光分解と電子伝達系による化学浸透でATPと還元型NADPをつくります。ストロマではルビスコがCO<sub>2</sub>とRuBPからGPを固定し、ATPと還元型NADPを用いてTPへ還元し、さらにATPでRuBPを再生します。二つの段階は密接に依存し合っています。</p>",
         zh: "<p>類囊體中的光依賴反應透過 PSII 光解水與化學滲透產生 ATP 與還原態 NADP。在基質中，Rubisco 把 CO<sub>2</sub> 與 RuBP 固定成 GP，再以 ATP 和還原態 NADP 把它還原成 TP，並用 ATP 再生 RuBP。兩個階段緊密互相依存。</p>"
       },
       widget: "photosynthesis",

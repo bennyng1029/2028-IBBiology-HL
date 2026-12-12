@@ -211,7 +211,7 @@
     atpSynShort: L("ATP synthase", "ATP合成酵素", "ATP 合成酶", "ATP 합성 효소"),
     redNadLbl: L("Reduced NAD → NAD⁺", "還元型NAD → NAD⁺", "還原態 NAD → NAD⁺", "환원형 NAD → NAD⁺"),
     redFadLbl: L("Reduced FAD → FAD", "還元型FAD → FAD", "還原態 FAD → FAD", "환원형 FAD → FAD"),
-    o2RxnLbl: L("O₂ + H⁺ + e⁻ → H₂O", "O₂ + H⁺ + e⁻ → H₂O", "O₂ + H⁺ + e⁻ → H₂O", "O₂ + H⁺ + e⁻ → H₂O"),
+    o2RxnLbl: L("½O₂ + 2H⁺ + 2e⁻ → H₂O", "½O₂ + 2H⁺ + 2e⁻ → H₂O", "½O₂ + 2H⁺ + 2e⁻ → H₂O", "½O₂ + 2H⁺ + 2e⁻ → H₂O"),
     noO2Badge: L("No O₂!", "O₂なし!", "無 O₂！", "O₂ 없음!"),
     heatBadge: L("Heat ↑↑", "熱放出 ↑↑", "熱能散失 ↑↑", "열 방출 ↑↑"),
     atpMake: L("ADP + Pᵢ → ATP", "ADP + Pᵢ → ATP", "ADP + Pᵢ → ATP", "ADP + Pᵢ → ATP"),
@@ -651,9 +651,8 @@
       });
       kohBtn.addEventListener("click", function () {
         st0.koh = !st0.koh;
-        if (!st0.playing && st0.tMin > 0) {
-          st0.volMm3 = instantRatePerG() * st0.mass * st0.tMin;
-        }
+        st0.tMin = 0;
+        st0.volMm3 = 0;
         drawOrgAndKoh();
         sync0Controls();
         draw0();
@@ -1406,7 +1405,7 @@
   }
 
   IB.registerWidget("cell-respiration", {
-    title: L("Respirometer & chemiosmosis", "呼吸計と化学滲透", "呼吸測定計與化學滲透", "호흡 측정계와 화학 삼투"),
+    title: L("Respirometer & chemiosmosis", "呼吸計と化学浸透", "呼吸測定計與化學滲透", "호흡 측정계와 화학 삼투"),
     mount: mount
   });
 })();

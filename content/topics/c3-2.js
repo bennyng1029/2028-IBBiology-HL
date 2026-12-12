@@ -191,7 +191,7 @@
           `<p>When a cut breaks the skin and small blood vessels, rapid <span class="term">blood clotting</span> prevents further blood loss and seals the opening before pathogens can enter the bloodstream.</p>
 <ol>
 <li><strong>Platelet plug and clotting factors:</strong> damaged tissue cells and <strong>platelets</strong> (cell fragments in blood) stick to exposed collagen at the wound and release <strong>clotting factors</strong>.</li>
-<li><strong>Activation of thrombin:</strong> clotting factors (with Ca<sup>2+</sup> ions and vitamin K) trigger an enzyme cascade that converts the inactive soluble plasma protein <strong>prothrombin</strong> into the active enzyme <strong>thrombin</strong>.</li>
+<li><strong>Activation of thrombin:</strong> clotting factors (with Ca<sup>2+</sup> ions) trigger an enzyme cascade that converts the inactive soluble plasma protein <strong>prothrombin</strong> (synthesised in the liver using vitamin K) into the active enzyme <strong>thrombin</strong>.</li>
 <li><strong>Fibrinogen to fibrin:</strong> thrombin catalyses the conversion of the <strong>soluble</strong> plasma protein <strong>fibrinogen</strong> into long, <strong>insoluble</strong> threads of <span class="term">fibrin</span>.</li>
 <li><strong>Clot and scab formation:</strong> the insoluble <strong>fibrin mesh</strong> weaves across the cut, trapping red blood cells and platelets to form a solid <strong>clot</strong>. As the surface dries, it hardens into a protective <strong>scab</strong> while new skin cells divide underneath.</li>
 </ol>
@@ -199,7 +199,7 @@
           `<p>切り傷で皮膚と細い血管が破れると、速やかな<strong>血液凝固 (blood clotting)</strong> が起こり、出血を止めるとともに病原体が血流に入る前に傷口をふさぎます。</p>
 <ol>
 <li><strong>血小板栓と凝固因子：</strong>傷ついた組織の細胞と<strong>血小板 (platelets)</strong>（血液中の細胞片）が傷口の露出したコラーゲンに付着し、<strong>凝固因子 (clotting factors)</strong> を放出します。</li>
-<li><strong>トロンビンの活性化：</strong>凝固因子は（Ca<sup>2+</sup> イオンやビタミンKの助けで）酵素の連鎖反応を引き起こし、血漿中の不活性なタンパク質<strong>プロトロンビン (prothrombin)</strong> を活性型酵素<strong>トロンビン (thrombin)</strong> に変換します。</li>
+<li><strong>トロンビンの活性化：</strong>凝固因子は（Ca<sup>2+</sup> イオンの助けで）酵素の連鎖反応を引き起こし、血漿中の不活性なタンパク質<strong>プロトロンビン (prothrombin)</strong>（肝臓でビタミンKを用いて合成）を活性型酵素<strong>トロンビン (thrombin)</strong> に変換します。</li>
 <li><strong>フィブリノーゲンからフィブリンへ：</strong>トロンビンは、血漿に<strong>溶けている（可溶性の）</strong>タンパク質<strong>フィブリノーゲン (fibrinogen)</strong> を、<strong>溶けない（不溶性の）</strong>長い繊維状の<strong>フィブリン (fibrin)</strong> へと変換する反応を触媒します。</li>
 <li><strong>血餅とかさぶたの形成：</strong>不溶性の<strong>フィブリン網</strong>が傷口に張りめぐらされ、赤血球や血小板を絡め取って固い<strong>血餅（血の塊）</strong>をつくります。表面が乾くと保護用の<strong>かさぶた</strong>になり、その下で新しい皮膚細胞が分裂して修復します。</li>
 </ol>
@@ -207,7 +207,7 @@
           `<p>當割傷破壞皮膚和微血管時，迅速的<strong>凝血 (blood clotting)</strong> 可阻止繼續失血，並在病原體進入血液前封閉傷口。</p>
 <ol>
 <li><strong>血小板栓與凝血因子：</strong>受損組織細胞和血液中的<strong>血小板 (platelets)</strong> 黏附在傷口暴露的膠原蛋白上，並釋放<strong>凝血因子 (clotting factors)</strong>。</li>
-<li><strong>凝血酶原轉化為凝血酶：</strong>凝血因子（在 Ca<sup>2+</sup> 離子及維生素 K 協助下）觸發酶促級聯反應，把血漿中無活性的蛋白質<strong>凝血酶原 (prothrombin)</strong> 轉化為具活性的酶——<strong>凝血酶 (thrombin)</strong>。</li>
+<li><strong>凝血酶原轉化為凝血酶：</strong>凝血因子（在 Ca<sup>2+</sup> 離子協助下）觸發酶促級聯反應，把血漿中無活性的蛋白質<strong>凝血酶原 (prothrombin)</strong>（在肝臟中藉維生素 K 合成）轉化為具活性的酶——<strong>凝血酶 (thrombin)</strong>。</li>
 <li><strong>纖維蛋白原轉化為纖維蛋白：</strong>凝血酶催化<strong>可溶性</strong>的血漿蛋白<strong>纖維蛋白原 (fibrinogen)</strong> 轉化為長而<strong>不溶性</strong>的<strong>纖維蛋白 (fibrin)</strong> 絲。</li>
 <li><strong>形成血凝塊與痂：</strong>不溶性的<strong>纖維蛋白網</strong>交織覆蓋傷口，困住紅血球和血小板形成固體<strong>血凝塊</strong>。表面風乾後變硬成為保護性的<strong>痂</strong>，讓下方的新皮膚細胞分裂癒合。</li>
 </ol>
@@ -518,7 +518,7 @@
 <p><strong>感染輔助 T 淋巴細胞與愛滋病 (AIDS) (C3.2.12)：</strong></p>
 <ol>
 <li>HIV 專門感染<strong>輔助 T 淋巴細胞 (helper T-lymphocytes)</strong>，利用逆轉錄酶把病毒 RNA 轉錄為 DNA，再操控宿主細胞製造新病毒並破壞輔助 T 細胞。</li>
-<li>首數年體內仍能補充輔助 T 細胞並產生抗 HIV 抗體（無症狀 HIV 帶菌階段），但病毒持續快速突變 (A2.3.6)。</li>
+<li>首數年體內仍能補充輔助 T 細胞並產生抗 HIV 抗體（無症狀 HIV 陽性階段），但病毒持續快速突變 (A2.3.6)。</li>
 <li>最終輔助 T 淋巴細胞數量持續急跌，無法激活 B 淋巴細胞，導致<strong>抗體生產失效</strong>及適應性免疫崩潰。</li>
 <li>這種嚴重免疫缺陷稱為<strong>愛滋病 (AIDS，後天免疫缺乏症候群)</strong>。患者會染上一般人不會患上的嚴重<strong>機會性感染 (opportunistic infections)</strong>（如真菌性肺炎、結核病、持續腹瀉）及罕見癌症，若無治療往往致命。</li>
 </ol>
@@ -540,7 +540,7 @@
 <ul>
 <li><strong>Bacterial cell wall synthesis:</strong> antibiotics such as penicillin block enzymes that cross-link the peptidoglycan cell wall, causing dividing bacteria to burst by osmosis. Human cells have no cell wall, so they are unharmed.</li>
 <li><strong>Prokaryotic 70S ribosomes:</strong> antibiotics such as tetracycline bind bacterial 70S ribosomes and stop protein synthesis without blocking the larger 80S cytoplasmic ribosomes of eukaryotic cells.</li>
-<li><strong>Bacterial enzymes:</strong> some antibiotics inhibit bacterial DNA-copying enzymes or metabolic pathways that humans obtain from food.</li>
+<li><strong>Bacterial enzymes:</strong> some antibiotics inhibit bacterial DNA-copying enzymes or metabolic pathways that synthesise nutrients humans obtain from food.</li>
 </ul>
 <p><strong>Why antibiotics fail against viruses:</strong> viruses are non-cellular (A2.3.1). They have <strong>no peptidoglycan cell wall</strong>, <strong>no 70S ribosomes</strong>, and <strong>no metabolism of their own</strong>. Instead, a virus replicates inside a host cell by using the host's eukaryotic 80S ribosomes, enzymes and ATP. Taking antibiotics for viral diseases such as influenza, the common cold or COVID-19 cannot stop the virus and only wastes the drug and drives bacterial resistance.</p>`,
           `<p><strong>抗生物質 (antibiotics)</strong> は（もともとアオカビ <em>Penicillium</em> などの腐生菌や土壌細菌から見つかった化学物質で、C4.1.18）、<strong>原核生物である細菌</strong>にはあるが真核生物であるヒトの細胞には<em>ない</em>構造や代謝過程を阻害して細菌感染症を治療します。</p>

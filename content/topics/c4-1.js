@@ -1192,7 +1192,7 @@
           },
           {
             left: L("Pathogenicity (+ / −)", "病原性 (+ / −)", "致病性 (+ / −)"),
-            right: L("The fungus Phytophthora infestans infecting potato leaves and causing blight.", "ジャガイモの葉に感染して疫病を起こす菌類 Phytophthora infestans。", "馬鈴薯晚疫病菌感染馬鈴薯葉片並引起病害。")
+            right: L("The oomycete (water mould) Phytophthora infestans infecting potato leaves and causing blight.", "ジャガイモの葉に感染して疫病を起こす卵菌（原生生物） Phytophthora infestans。", "馬鈴薯晚疫病菌感染馬鈴薯葉片並引起病害。")
           },
           {
             left: L("Interspecific competition (− / −)", "種間競争 (− / −)", "種間競爭 (− / −)"),

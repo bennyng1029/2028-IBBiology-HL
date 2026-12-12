@@ -428,8 +428,8 @@
     var threshold = 50;
     var active = d >= 55;
     var lum;
-    if (ai < 46) lum = 0;
-    else if (ai < 50) lum = Math.round((ai - 46) * 5);
+    if (!active) lum = 0;
+    else if (ai < 50) lum = 0;
     else lum = clamp(Math.round(50 + 50 * Math.min(1, (ai - 50) / 38)), 0, 100);
     return { density: d, ai: ai, threshold: threshold, active: active, lum: lum };
   }
@@ -1194,7 +1194,7 @@
         drawBilayer(g, [[156, 224]]);
         drawBlockedCue(g, 34);
 
-        var open = s >= 1;
+        var open = s === 1 || s === 2;
         var shift = open ? 9 : 0;
         g.appendChild(sv("rect", {
           x: 158 - shift, y: 54, width: 28, height: 50, rx: 6,
@@ -1230,7 +1230,7 @@
         });
         g.appendChild(sv("text", { x: 324, y: 65, "text-anchor": "middle", class: "cs-halo", style: "font-size:13px;font-weight:700;fill:var(--warn)", text: t(T.highNa) }));
 
-        if (s >= 2) {
+        if (s === 2) {
           g.appendChild(sv("line", {
             x1: 190, y1: 48, x2: 190, y2: 176,
             stroke: "var(--warn)", "stroke-width": "2.6",
@@ -1239,6 +1239,11 @@
           [[190, 82], [184, 146], [204, 164], [174, 184], [210, 194]].forEach(function (p, idx) {
             var ion = drawNaIon(g, p[0], p[1]);
             if (idx === 0) pwRefs.animTargets.push({ el: ion, type: "drop", x: 190, y0: 54, y1: 162, phase: 0 });
+          });
+          g.appendChild(sv("text", { x: 230, y: 152, class: "cs-halo", style: "font-size:13.5px;font-weight:700;fill:var(--warn)", text: t(T.achAmp) }));
+        } else if (s === 3) {
+          [[184, 146], [204, 164], [174, 184], [210, 194]].forEach(function (p) {
+            drawNaIon(g, p[0], p[1]);
           });
           g.appendChild(sv("text", { x: 230, y: 152, class: "cs-halo", style: "font-size:13.5px;font-weight:700;fill:var(--warn)", text: t(T.achAmp) }));
         }

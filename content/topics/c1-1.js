@@ -884,7 +884,7 @@
         right: L("Once all enzyme active sites are saturated with substrate, enzyme concentration becomes limiting and the rate reaches a plateau.", "すべての活性部位が基質で飽和すると酵素濃度が制限要因となり、反応速度はプラトー (頭打ち) に達します。", "當所有活性部位都被底物飽和後，酶濃度成為限制因素，反應速率會達至平台期。")
       },
       {
-        wrong: L("Adding excess substrate restores the maximum rate for both competitive and non-competitive inhibitors.", "競争的阻害でも非競争的阻害でも、基質を大量に加えれば最大反応速度が回復する。", "無論是競爭性抑製還是非競爭性抑制，只要加入過量底物都能恢復最大反應速率。"),
+        wrong: L("Adding excess substrate restores the maximum rate for both competitive and non-competitive inhibitors.", "競争的阻害でも非競争的阻害でも、基質を大量に加えれば最大反応速度が回復する。", "無論是競爭性抑制還是非競爭性抑制，只要加入過量底物都能恢復最大反應速率。"),
         right: L("High [S] only outcompetes a competitive inhibitor at the active site; a non-competitive inhibitor binds an allosteric site, so the maximum rate remains lowered.", "高い [S] で打ち勝てるのは活性部位を奪い合う競争的阻害だけです。非競争的阻害はアロステリック部位に結合するため、最大速度は低下したままです。", "高 [S] 只能壓倒在活性部位競爭的競爭性抑制劑；非競爭性抑制劑結合在別構部位，因此最大速率仍維持在較低水平。")
       }
     ],
@@ -1089,7 +1089,7 @@
         id: "c1-1-q07", type: "short", ahl: false, difficulty: 2, ref: "C1.1.9", paper: "1B",
         commandTerm: "Calculate", marks: 4,
         data: L(
-          "<p>A student mixed catalase extract with excess hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) in a flask buffered at pH 7.0 and kept at 25 °C. The volume of oxygen gas collected in a gas syringe was recorded every 15 s (illustrative data).</p>" +
+          "<p>A student mixed catalase extract with hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) in a flask buffered at pH 7.0 and kept at 25 °C. The volume of oxygen gas collected in a gas syringe was recorded every 15 s (illustrative data).</p>" +
           "<table><tr><th>Time / s</th><th>0</th><th>15</th><th>30</th><th>45</th><th>60</th><th>75</th><th>90</th></tr>" +
           "<tr><td><strong>O<sub>2</sub> volume / cm<sup>3</sup></strong></td><td>0.0</td><td>12.0</td><td>24.0</td><td>31.5</td><td>35.0</td><td>36.0</td><td>36.0</td></tr></table>",
           "<p>ある生徒が pH 7.0 の緩衝液と 25 °C に保ったフラスコ内で、カタラーゼ抽出液と過酸化水素 (H<sub>2</sub>O<sub>2</sub>) を混合し、ガスシリンジに集まった酸素の体積を 15 秒ごとに記録した (説明用のデータ)。</p>" +

@@ -59,12 +59,12 @@ IB.registerLab({
     },
     {
       title: {
-        en: "Resting potential, action potential & myelination",
-        ja: "静止電位・活動電位と跳躍伝導",
-        zh: "靜息電位、動作電位與有髓鞘傳導"
+        en: "Resting potential, action potential & myelination (SL & HL)",
+        ja: "静止電位・活動電位と髄鞘化 (SL & HL)",
+        zh: "靜息電位、動作電位與有髓鞘傳導 (SL & HL)"
       },
       ahl: false,
-      refs: ["C2.2.2", "C2.2.3", "C2.2.4"],
+      refs: ["C2.2.2", "C2.2.3", "C2.2.4", "C2.2.8", "C2.2.10"],
       intro: {
         en: "<p>The ATP-driven Na<sup>+</sup>/K<sup>+</sup> pump maintains ion gradients across the axon membrane (3 Na<sup>+</sup> out, 2 K<sup>+</sup> in) to hold a resting potential near −70 mV. Once depolarisation crosses threshold (−55 mV), voltage-gated Na<sup>+</sup> channels spike the potential to +30 mV before K<sup>+</sup> efflux restores resting charge, propagating along the axon.</p>",
         ja: "<p>ATPを使うNa<sup>+</sup>/K<sup>+</sup>ポンプが軸索膜の内外に濃度勾配（Na<sup>+</sup>を3個出し、K<sup>+</sup>を2個入れる）を維持し、約−70 mVの静止電位を保ちます。脱分極が閾値（−55 mV）に達すると電位依存性Na<sup>+</sup>チャネルが開いて+30 mVへ跳ね上がり、続いてK<sup>+</sup>流出で再分極して伝導が伝わります。</p>",
@@ -73,30 +73,30 @@ IB.registerLab({
       widget: "action-potential",
       options: { tab: 0 },
       task: {
-        en: "Test a sub-threshold stimulus first, then cross threshold to trigger a full +30 mV action potential and scrub the oscilloscope trace. Switch Myelination ON to see why mammalian myelinated fibres conduct faster than giant squid unmyelinated axons.",
-        ja: "まず閾値未満の刺激を試してから閾値を超える刺激を与え、オシロスコープ波形を時間スライダーで確認しましょう。次に「有髄」をオンにし、巨大なイカ無髄軸索よりも哺乳類の有髄神経のほうが速く伝導できる理由を説明しましょう。",
-        zh: "先測試低於閾值的刺激，再施加大於閾值的刺激觸發完整的 +30 mV 動作電位並拖動時間軸觀察示波器波形。開啟有髓鞘選項，說明為何哺乳類較細的有髓鞘纖維傳導速度快過巨烏賊無髓鞘軸突。"
+        en: "Switch Myelination ON to see why mammalian myelinated fibres conduct faster than unmyelinated squid giant axons (SL). Then (HL extension) test a sub-threshold stimulus vs threshold to trigger a +30 mV action potential and scrub the oscilloscope trace.",
+        ja: "「有髄」をオンにし、無髄のイカ巨大軸索よりも哺乳類の有髄神経のほうが速く伝導できる理由を説明しましょう（SL）。続いて（HL発展）閾値未満の刺激と閾値を超える刺激を比べ、オシロスコープ波形を時間スライダーで確認しましょう。",
+        zh: "開啟有髓鞘選項，說明為何哺乳類較細的有髓鞘纖維傳導速度快過烏賊無髓鞘巨型軸突（SL）。再（HL 延伸）比較低於閾值與高於閾值的刺激以觸發 +30 mV 動作電位，並拖動時間軸觀察示波器波形。"
       }
     },
     {
       title: {
-        en: "Synapses, summation & exogenous chemicals",
-        ja: "シナプス伝達・加重と化学物質の影響",
-        zh: "突觸傳遞、總和作用與外源化學物"
+        en: "Synapses (SL), summation & exogenous chemicals (HL)",
+        ja: "シナプス伝達 (SL)・加重と外因性化学物質 (HL)",
+        zh: "突觸傳遞 (SL)、總和作用與外源化學物 (HL)"
       },
       ahl: false,
-      refs: ["C2.2.5", "C2.2.6", "C2.2.7"],
+      refs: ["C2.2.5", "C2.2.6", "C2.2.7", "C2.2.12", "C2.2.13", "C2.2.14"],
       intro: {
-        en: "<p>At a chemical synapse, Ca<sup>2+</sup> entry triggers exocytosis of neurotransmitter vesicles. Acetylcholine opens postsynaptic Na<sup>+</sup> channels to create an excitatory potential (EPSP) before acetylcholinesterase breaks it down. Drugs and insecticides can disrupt binding or reuptake across this cleft.</p>",
-        ja: "<p>化学シナプスではCa<sup>2+</sup>流入をきっかけに小胞のエキソサイトーシスが起こり、アセチルコリンがシナプス後膜のNa<sup>+</sup>チャネルを開いて興奮性シナプス後電位（EPSP）を生み、その後アセチルコリンエステラーゼで分解されます。薬物や殺虫剤はこの結合や再取り込みを妨げます。</p>",
-        zh: "<p>在化學突觸中，Ca<sup>2+</sup> 內流觸發突觸囊泡胞吐，乙醯膽鹼開啟突觸後膜 Na<sup>+</sup> 通道產生興奮性突觸後電位（EPSP），隨後被乙醯膽鹼酯酶分解。藥物與殺蟲劑可干擾受體結合或再攝取。</p>"
+        en: "<p>At a chemical synapse, Ca<sup>2+</sup> entry triggers exocytosis of neurotransmitter vesicles. Acetylcholine opens postsynaptic Na<sup>+</sup> channels to create an excitatory potential (EPSP) before acetylcholinesterase breaks it down. At HL, inhibitory inputs, summation, and drugs/insecticides disrupting binding or reuptake are explored.</p>",
+        ja: "<p>化学シナプスではCa<sup>2+</sup>流入をきっかけに小胞のエキソサイトーシスが起こり、アセチルコリンがシナプス後膜のNa<sup>+</sup>チャネルを開いて興奮性シナプス後電位（EPSP）を生み、その後アセチルコリンエステラーゼで分解されます。HLでは抑制性入力・加重・薬物や殺虫剤による結合や再取り込みの阻害を学びます。</p>",
+        zh: "<p>在化學突觸中，Ca<sup>2+</sup> 內流觸發突觸囊泡胞吐，乙醯膽鹼開啟突觸後膜 Na<sup>+</sup> 通道產生興奮性突觸後電位（EPSP），隨後被乙醯膽鹼酯酶分解。HL 部分則探討抑制性輸入、總和作用，以及藥物與殺蟲劑如何干擾受體結合或再攝取。</p>"
       },
       widget: "action-potential",
       options: { tab: 1 },
       task: {
-        en: "Run normal acetylcholine transmission, then test Summation by switching inhibitory input ON alongside two excitatory inputs. Finally compare neonicotinoids (irreversible receptor block) with cocaine (blocked dopamine reuptake).",
-        ja: "通常のアセチルコリン伝達を実行したあと、「加重」モードで2つの興奮性入力と1つの抑制性入力を組み合わせてみましょう。最後にネオニコチノイド（受容体への不可逆結合）とコカイン（ドーパミン再取り込み阻害）の違いを比べましょう。",
-        zh: "先運行正常乙醯膽鹼傳遞，再到「總和」模式測試兩個興奮性輸入加一個抑制性輸入如何決定是否跨過閾值。最後比較新菸鹼類殺蟲劑與可卡因的作用機制。"
+        en: "Run normal acetylcholine transmission (SL). Then (HL) test Summation by switching inhibitory input ON alongside two excitatory inputs, and compare neonicotinoids (irreversible receptor block) with cocaine (blocked dopamine reuptake).",
+        ja: "通常のアセチルコリン伝達を実行しましょう（SL）。続いて（HL）「加重」モードで2つの興奮性入力と1つの抑制性入力を組み合わせ、最後にネオニコチノイド（受容体への不可逆結合）とコカイン（ドーパミン再取り込み阻害）の違いを比べましょう。",
+        zh: "先運行正常乙醯膽鹼傳遞（SL）。再於（HL）「總和」模式測試兩個興奮性輸入加一個抑制性輸入如何決定是否跨過閾值，最後比較新煙鹼類殺蟲劑與可卡因的作用機制。"
       }
     },
     {

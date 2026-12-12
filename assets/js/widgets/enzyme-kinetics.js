@@ -699,7 +699,7 @@
           var xNext = idx < 3 ? nodes[idx + 1] - 12 : 408;
           s += '<line x1="' + (nx + 12) + '" y1="71" x2="' + xNext + '" y2="71" stroke="' + pathCol + '" stroke-width="2.2"' + stepDash + "/>";
           s += '<polygon points="' + xNext + ',71 ' + (xNext - 6) + ',67 ' + (xNext - 6) + ',75" fill="' + pathCol + '"/>';
-          s += '<text class="ek-t-m" x="' + ((nx + 12 + xNext) / 2) + '" y="56" font-size="13" font-weight="700" text-anchor="middle">' + eNames[idx + 1] + "</text>";
+          s += '<text class="ek-t-m" x="' + ((nx + 12 + xNext) / 2) + '" y="56" font-size="13" font-weight="700" text-anchor="middle">' + eNames[idx] + "</text>";
         });
 
         // Isoleucine pool box on right

@@ -139,7 +139,7 @@
     reuptake: L("Reuptake pump", "再取り込みポンプ", "再攝取泵", "재흡수 펌프"),
     acheLbl: L("AChE enzyme", "AChE酵素", "乙醯膽鹼酯酶", "AChE 효소"),
     blockedLbl: L("Blocked!", "遮断!", "被阻斷!", "차단됨!"),
-    irrevLbl: L("Irreversible binding!", "不可逆的結合!", "不可逆結合!", "비활성 불가 결합!"),
+    irrevLbl: L("Irreversible binding!", "不可逆的結合!", "不可逆結合!", "비가역적 결합!"),
     paralysisLbl: L("Continuous Na⁺ influx → block", "持続的Na⁺流入 → 麻痺", "持續 Na⁺ 內流 → 癱瘓", "지속 Na⁺ 유입 → 마비"),
     prolongedLbl: L("Dopamine stays in cleft", "ドーパミンが間隙に滞留", "多巴胺滯留突觸間隙", "도파민이 틈에 남음"),
     e1Btn: L("E1 (+10 mV)", "E1 (+10 mV)", "興奮 E1 (+10 mV)", "흥분 E1 (+10 mV)"),
@@ -153,12 +153,12 @@
     sumNet: L("Hillock sum:", "軸索小丘の合計:", "軸突丘總和：", "축삭 둔덕 합:"),
     msgAch: L("Excitatory synapse (ACh): an action potential opens presynaptic Ca²⁺ channels → Ca²⁺ triggers vesicle exocytosis → acetylcholine (ACh) diffuses across the cleft and opens postsynaptic Na⁺ channels (EPSP depolarisation) → acetylcholinesterase breaks down ACh to stop the signal.", "興奮性シナプス (アセチルコリン): 活動電位でCa²⁺チャネルが開き、Ca²⁺流入により小胞が開口放出されます。アセチルコリンがシナプス後膜のNa⁺チャネルを開きEPSPが生じます。その後、アセチルコリンエステラーゼがAChを分解して信号を止めます。", "興奮性突觸（乙醯膽鹼 ACh）：動作電位令突觸前膜 Ca²⁺ 通道打開 → Ca²⁺ 進入促成囊泡胞吐 → 乙醯膽鹼擴散至突觸後膜開啟 Na⁺ 通道產生去極化（EPSP）→ 乙醯膽鹼酯酶分解乙醯膽鹼以終止訊號。", "흥분성 시냅스(아세틸콜린): 활동 전위가 오면 Ca²⁺ 통로가 열려 Ca²⁺가 유입되고 소낭이 세포외 배출된다. 아세틸콜린이 시냅스 후 막의 Na⁺ 통로를 열어 EPSP 탈분극을 일으키며, 아세틸콜린에스터레이스가 ACh를 분해해 신호를 멈춘다."),
     msgIpsp: L("Inhibitory synapse (IPSP): inhibitory neurotransmitter opens Cl⁻ channels (or K⁺ channels), letting Cl⁻ enter (or K⁺ exit). Postsynaptic potential hyperpolarises (e.g. −78 mV), moving further away from the −55 mV threshold.", "抑制性シナプス (IPSP): 抑制性神経伝達物質がCl⁻チャネル（またはK⁺チャネル）を開き、Cl⁻流入（またはK⁺流出）により過分極（例: −78 mV）します。これにより閾値−55 mVから遠ざかります。", "抑制性突觸（抑制性突觸後電位 IPSP）：抑制性神經遞質開啟 Cl⁻ 通道（或 K⁺ 通道），使 Cl⁻ 內流（或 K⁺ 外流），令突觸後膜超極化（如 −78 mV），使膜電位遠離 −55 mV 閾電位。", "억제성 시냅스(억제성 시냅스 후 전위, IPSP): 억제성 신경 전달 물질이 Cl⁻ 통로(또는 K⁺ 통로)를 열어 Cl⁻가 유입(또는 K⁺ 유출)되면 막전위가 −78 mV 등으로 과분극되어 −55 mV 역치에서 멀어진다."),
-    msgSumOn: L("Spatial summation reaches threshold! Both excitatory inputs (E1 + E2 = +20 mV) overcome any inhibition, raising the axon hillock from −70 mV to −50 mV (≥ −55 mV) and firing an all-or-nothing action potential.", "空間的加重により閾値に到達！2つの興奮性入力 (E1+E2) が軸索小丘を−70 mVから−50 mV (≥ −55 mV) へ脱分極させ、全か無かの活動電位が発生します。", "空間累加達到閾電位！兩個興奮性輸入（E1 + E2 = +20 mV）使軸突丘從 −70 mV 升至 −50 mV（≥ −55 mV），觸發全或無的動作電位。", "공간 가중으로 역치에 도달했다! 두 흥분성 입력(E1 + E2 = +20 mV)이 축삭 둔덕을 −70 mV에서 −50 mV(≥ −55 mV)로 올려 실무율에 따라 활동 전위가 발화한다."),
+    msgSumOn: L("Spatial summation reaches threshold! Both excitatory inputs (E1 + E2 = +20 mV) with no inhibition raise the axon hillock from −70 mV to −50 mV (≥ −55 mV) and fire an all-or-nothing action potential.", "空間的加重により閾値に到達！2つの興奮性入力 (E1+E2) が軸索小丘を−70 mVから−50 mV (≥ −55 mV) へ脱分極させ、全か無かの活動電位が発生します。", "空間累加達到閾電位！兩個興奮性輸入（E1 + E2 = +20 mV）使軸突丘從 −70 mV 升至 −50 mV（≥ −55 mV），觸發全或無的動作電位。", "공간 가중으로 역치에 도달했다! 두 흥분성 입력(E1 + E2 = +20 mV)이 축삭 둔덕을 −70 mV에서 −50 mV(≥ −55 mV)로 올려 실무율에 따라 활동 전위가 발화한다."),
     msgSumOff: L("Sub-threshold summation: the combined EPSPs and IPSPs at the axon hillock remain below −55 mV, so no action potential fires. Try toggling E1, E2 and I1 to compare!", "閾値未満の統合: 軸索小丘でのEPSPとIPSPの合計が−55 mV未満にとどまるため、活動電位は発生しません。E1・E2・I1を切り替えて比べてみましょう。", "總和低於閾電位：軸突丘上的興奮與抑制性突觸後電位總和仍低於 −55 mV，不會觸發動作電位。試切換 E1、E2 與 I1 比較結果！", "역치 미만 합산: 축삭 둔덕에서 EPSP와 IPSP의 합이 −55 mV보다 낮아 활동 전위가 발생하지 않는다. E1, E2, I1 스위치를 눌러 비교해 보자!"),
     msgNeo: L("Neonicotinoid insecticide: binds irreversibly to insect acetylcholine receptors in the postsynaptic membrane. Acetylcholinesterase cannot break it down, causing continuous Na⁺ influx, overstimulation, and synaptic block/paralysis.", "ネオニコチノイド系殺虫剤: 昆虫のシナプス後膜にあるアセチルコリン受容体に不可逆的に結合します。AChEで分解されず、持続的なNa⁺流入による過剰刺激と麻痺・伝導遮断を引き起こします。", "新煙鹼類殺蟲劑：不可逆地結合昆蟲突觸後膜的乙醯膽鹼受體。乙醯膽鹼酯酶無法將其分解，導致 Na⁺ 持續內流、過度興奮並引致麻痺與突觸阻斷。", "네오니코티노이드 살충제: 곤충 시냅스 후 막의 아세틸콜린 수용체에 비가역적으로 결합한다. AChE가 이를 분해하지 못해 지속적인 Na⁺ 유입, 과잉 자극, 마비 및 시냅스 차단을 일으킨다."),
     msgCoc: L("Cocaine: binds to and blocks dopamine reuptake transporters on the presynaptic membrane. Dopamine remains in the synaptic cleft and keeps stimulating postsynaptic receptors, prolonging neural transmission.", "コカイン: シナプス前膜のドーパミン再取り込み輸送体を阻害します。ドーパミンがシナプス間隙に残り続けて受容体を繰り返し刺激するため、興奮性伝達が延長されます。", "古柯鹼（可卡因）：阻斷突觸前膜的多巴胺再攝取轉運體，使多巴胺滯留於突觸間隙並持續刺激突觸後受體，延長神經興奮訊號。", "코카인: 시냅스 전 막의 도파민 재흡수 수송체를 차단한다. 도파민이 시냅스 틈에 남아 시냅스 후 수용체를 계속 자극하므로 흥분성 신호 전달이 길어진다."),
     det1: L("Excitatory neurotransmitters (e.g. ACh) trigger EPSPs; inhibitory neurotransmitters trigger IPSPs. Neurons integrate hundreds of EPSPs and IPSPs in both space (multiple synapses) and time (rapid bursts at one synapse) at the axon hillock. Neonicotinoids bind insect ACh receptors far more strongly than mammalian ones.", "興奮性神経伝達物質 (AChなど) はEPSPを、抑制性物質はIPSPを生じます。軸索小丘では多数のシナプスからの空間的加重と、同じシナプスでの連続発火による時間的加重が統合されます。ネオニコチノイドは哺乳類よりも昆虫のACh受容体に強く結合します。", "興奮性神經遞質（如乙醯膽鹼）產生 EPSP；抑制性遞質產生 IPSP。神經元在軸突丘整合空間累加（多個突觸）及時間累加（單一突觸高頻率傳入）。新煙鹼類對昆蟲乙醯膽鹼受體的親和力遠高於哺乳動物。", "흥분성 신경 전달 물질(예: ACh)은 EPSP를, 억제성 물질은 IPSP를 만든다. 뉴런은 축삭 둔덕에서 공간 가중(여러 시냅스)과 시간 가중(한 시냅스의 빠른 연속 자극)을 통합한다. 네오니코티노이드는 포유류보다 곤충의 ACh 수용체에 훨씬 강하게 결합한다."),
-    exam1: L("Ca²⁺ influx triggers exocytosis across the cleft; summation of EPSPs and IPSPs at the axon hillock decides firing, while cocaine blocks dopamine reuptake and neonicotinoids block insect ACh receptors permanently.", "Ca²⁺流入が小胞の開口放出を起こし、軸索小丘でのEPSPとIPSPの加重が発火を決めます。コカインはドーパミン再取り込みを、ネ오ニコチノイドは昆虫ACh受容体を阻害します。", "Ca²⁺ 內流促成胞吐；軸突丘對 EPSP 與 IPSP 的整合決定是否發放動作電位；古柯鹼阻斷多巴胺再攝取，新煙鹼類則不可逆地佔據昆蟲乙醯膽鹼受體。", "Ca²⁺ 유입이 소낭의 세포외 배출을 일으키며, 축삭 둔덕에서 EPSP와 IPSP의 합산이 발화를 결정한다. 코카인은 도파민 재흡수를, 네오니코티노이드는 곤충 ACh 수용체를 차단한다."),
+    exam1: L("Ca²⁺ influx triggers exocytosis across the cleft; summation of EPSPs and IPSPs at the axon hillock decides firing, while cocaine blocks dopamine reuptake and neonicotinoids block insect ACh receptors permanently.", "Ca²⁺流入が小胞の開口放出を起こし、軸索小丘でのEPSPとIPSPの加重が発火を決めます。コカインはドーパミン再取り込みを、ネオニコチノイドは昆虫ACh受容体を阻害します。", "Ca²⁺ 內流促成胞吐；軸突丘對 EPSP 與 IPSP 的整合決定是否發放動作電位；古柯鹼阻斷多巴胺再攝取，新煙鹼類則不可逆地佔據昆蟲乙醯膽鹼受體。", "Ca²⁺ 유입이 소낭의 세포외 배출을 일으키며, 축삭 둔덕에서 EPSP와 IPSP의 합산이 발화를 결정한다. 코카인은 도파민 재흡수를, 네오니코티노이드는 곤충 ACh 수용체를 차단한다."),
     more1: L("More detail (spatial/temporal summation & receptors)", "詳しい解説（空間的・時間的加重と受容体）", "更多資料（空間與時間累加 · 受體專一性）", "더 자세히(공간/시간 가중 · 수용체)"),
     legCa: L("Ca²⁺", "Ca²⁺", "Ca²⁺", "Ca²⁺"),
     legNt: L("Neurotransmitter", "神経伝達物質", "神經遞質", "신경 전달 물질"),
@@ -349,10 +349,11 @@
     s += '<text x="358" y="116" text-anchor="middle" font-size="11.5" font-weight="700">' + t(T.kChShort) + '</text>';
 
     // Polarity & Intracellular label
-    var polOut = naOpen ? "−" : "+";
-    var polIn = naOpen ? "+" : "−";
+    var posIn = vm > 0;
+    var polOut = posIn ? "−" : "+";
+    var polIn = posIn ? "+" : "−";
     s += '<text x="200" y="36" text-anchor="middle" font-size="13" font-weight="700" style="fill:var(--muted)">' + polOut + '  ' + polOut + '</text>';
-    s += '<text x="298" y="129" text-anchor="middle" font-size="13" font-weight="700" style="fill:' + (naOpen ? "var(--good)" : "var(--muted)") + '">' + polIn + '   ' + polIn + '</text>';
+    s += '<text x="298" y="129" text-anchor="middle" font-size="13" font-weight="700" style="fill:' + (posIn ? "var(--good)" : "var(--muted)") + '">' + polIn + '   ' + polIn + '</text>';
     s += '<text x="10" y="143" font-size="12.5" font-weight="700">' + t(T.inside) + '</text>';
 
     // Divider line

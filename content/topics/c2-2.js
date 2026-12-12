@@ -19,8 +19,8 @@
       xLbl: { en: "Time (ms)", ja: "時間 (ms)", zh: "時間 (ms)" },
       rest: { en: "Resting (−70 mV)", ja: "静止電位 (−70 mV)", zh: "靜息電位 (−70 mV)" },
       thresh: { en: "Threshold (−55 mV)", ja: "閾値 (−55 mV)", zh: "閾值 (−55 mV)" },
-      depol: { en: "Depolarisation (+Na⁺ in)", ja: "脱分極 (Na⁺ 流入)", zh: "去極化 (Na⁺ 流入)" },
-      repol: { en: "Repolarisation (+K⁺ out)", ja: "再分極 (K⁺ 流出)", zh: "復極化 (K⁺ 流出)" },
+      depol: { en: "Depolarisation (Na⁺ in)", ja: "脱分極 (Na⁺ 流入)", zh: "去極化 (Na⁺ 流入)" },
+      repol: { en: "Repolarisation (K⁺ out)", ja: "再分極 (K⁺ 流出)", zh: "復極化 (K⁺ 流出)" },
       hyper: { en: "Hyperpolarisation", ja: "過分極", zh: "超極化" },
       sub: { en: "Sub-threshold stimulus", ja: "閾値未満の刺激", zh: "低於閾值的刺激" }
     };
@@ -284,7 +284,7 @@
           "<ul><li><strong>髄鞘化 (myelination):</strong> シュワン細胞がつくる脂質に富む<strong>髄鞘 (myelin sheath)</strong> で軸索を包むと、膜が電気的に絶縁され、伝導速度が劇的に速くなります。</li>" +
           "<li><strong>軸索の直径 (axon diameter):</strong> 軸索が太いほど細胞質の断面積が大きくなり、繊維内部をイオンが移動するときの<strong>内部抵抗が減少</strong>するため、伝導速度が上がります。</li></ul>" +
           "<p><strong>無脊椎動物と脊椎動物の戦略の比較：</strong></p>" +
-          "<table><tr><th>特徴</th><th>ダイオウイカの無髄軸索 (giant squid)</th><th>哺乳類の有髄軸索</th></tr>" +
+          "<table><tr><th>特徴</th><th>イカの無髄軸索 (giant squid)</th><th>哺乳類の有髄軸索</th></tr>" +
           "<tr><td>髄鞘</td><td>なし（無髄, unmyelinated）</td><td>あり（有髄, myelinated）</td></tr>" +
           "<tr><td>代表的な直径</td><td>非常に太い（約 500–1000 µm）</td><td>はるかに細い（約 1–20 µm）</td></tr>" +
           "<tr><td>伝導速度</td><td>速い（約 20–25 m s<sup>−1</sup>）</td><td>非常に速い（約 60–120 m s<sup>−1</sup>）</td></tr>" +
@@ -325,7 +325,7 @@
           "<p><strong>突觸 (synapse)</strong> 是神經元與另一個神經元或與<strong>效應器細胞 (effector cell)</strong>（例如神經肌肉接合處的骨骼肌纖維或腺細胞）傳遞訊息的接點。在化學突觸中，兩個細胞並不直接相連，而是把電衝動轉化為化學訊號。</p>" +
           "<ul><li><strong>突觸前神經元 (presynaptic neuron)：</strong>發出訊號的神經元，其軸突末梢內有大量線粒體（提供 ATP）以及裝滿神經遞質分子的<strong>突觸囊泡 (synaptic vesicle)</strong>。</li>" +
           "<li><strong>突觸間隙 (synaptic cleft)：</strong>分隔突觸前膜與突觸後膜的狹窄充滿液體的空隙（約 20–40 nm 闊）。</li>" +
-          "<li><strong>突觸後細胞 (postsynaptic cell)：</strong>接收訊號的神經元或效應器細胞，其質膜上帶有與神經遞質互補的特定<strong>受容體蛋白 (receptor protein)</strong>。</li></ul>" +
+          "<li><strong>突觸後細胞 (postsynaptic cell)：</strong>接收訊號的神經元或效應器細胞，其質膜上帶有與神經遞質互補的特定<strong>受體蛋白 (receptor protein)</strong>。</li></ul>" +
           "<p>由於囊泡只存在於突觸前末梢，而受體位於突觸後膜上，突觸確保訊號只能沿<strong>單一方向</strong>傳遞。</p>"
         )
       },
@@ -369,17 +369,17 @@
           "<li><strong>Ca<sup>2+</sup> 離子順濃度梯度擴散進入</strong>突觸前細胞質。</li>" +
           "<li>Ca<sup>2+</sup> 流入促使<strong>突觸囊泡</strong>移向並與突觸前膜融合，以<strong>胞吐作用 (exocytosis)</strong> 把神經遞質釋放至突觸間隙。</li>" +
           "<li>神經遞質分子順濃度梯度迅速擴散橫過狹窄的突觸間隙。</li></ol>" +
-          "<p><strong>2. 乙酰膽鹼與興奮性突觸後電位 (EPSP) (C2.2.7)：</strong></p>" +
-          "<ol><li><strong>乙酰膽鹼 (acetylcholine, ACh)</strong> 與突觸後膜上特定的受體蛋白（配體門控 Na<sup>+</sup> 通道）結合。</li>" +
+          "<p><strong>2. 乙醯膽鹼與興奮性突觸後電位 (EPSP) (C2.2.7)：</strong></p>" +
+          "<ol><li><strong>乙醯膽鹼 (acetylcholine, ACh)</strong> 與突觸後膜上特定的受體蛋白（配體門控 Na<sup>+</sup> 通道）結合。</li>" +
           "<li>通道打開，讓 <strong>Na<sup>+</sup> 離子擴散進入</strong>突觸後細胞。</li>" +
           "<li>帶正電的 Na<sup>+</sup> 流入令突觸後膜去極化，產生局部的<strong>興奮性突觸後電位 (EPSP)</strong>。若去極化達到<strong>閾值</strong>，便會在突觸後神經元觸發動作電位（或在肌纖維引起收縮）。</li>" +
-          "<li><strong>清除突觸間隙：</strong>為防止持續刺激並讓突觸重置，乙酰膽鹼會迅速被<strong>乙酰膽鹼酯酶 (acetylcholinesterase)</strong> 分解為乙酸和膽鹼（再攝取後利用 ATP 重新合成 ACh）。其他神經遞質則直接藉突觸前膜的轉運體進行<strong>再攝取 (reuptake)</strong> 清除。</li></ol>" +
+          "<li><strong>清除突觸間隙：</strong>為防止持續刺激並讓突觸重置，乙醯膽鹼會迅速被<strong>乙醯膽鹼酯酶 (acetylcholinesterase)</strong> 分解為乙酸和膽鹼（再攝取後利用 ATP 重新合成 ACh）。其他神經遞質則直接藉突觸前膜的轉運體進行<strong>再攝取 (reuptake)</strong> 清除。</li></ol>" +
           "<p>請切換至下方互動工具的第二個分頁，逐步觀察 Ca<sup>2+</sup> 流入、囊泡胞吐、ACh 結合與酶促分解。</p>"
         ),
         examTip: L(
           "Keep the two ions separate: Ca²⁺ enters the presynaptic terminal (triggers exocytosis); Na⁺ enters the postsynaptic cell (causes depolarisation / EPSP). Also distinguish acetylcholine (neurotransmitter) from acetylcholinesterase (enzyme).",
           "2つのイオンの役割を混同しないこと：Ca²⁺ はシナプス前末端に入って開口分泌を起こし、Na⁺ はシナプス後細胞に入って脱分極（EPSP）を起こします。アセチルコリン（神経伝達物質）とアセチルコリンエステラーゼ（分解酵素）も区別しましょう。",
-          "切勿混淆兩種離子：Ca²⁺ 進入突觸前末梢（觸發胞吐）；Na⁺ 進入突觸後細胞（引起去極化 / EPSP）。亦要分辨乙酰膽鹼（神經遞質）與乙酰膽鹼酯酶（分解酶）。"
+          "切勿混淆兩種離子：Ca²⁺ 進入突觸前末梢（觸發胞吐）；Na⁺ 進入突觸後細胞（引起去極化 / EPSP）。亦要分辨乙醯膽鹼（神經遞質）與乙醯膽鹼酯酶（分解酶）。"
         )
       },
       {
@@ -501,13 +501,13 @@
           "<ul><li><strong>ネオニコチノイド (neonicotinoids, 殺虫剤)：</strong>イミダクロプリドなどのネオニコチノイドは、昆虫のシナプス後膜にある<strong>アセチルコリン受容体に不可逆的に結合</strong>します。<strong>アセチルコリンエステラーゼによって分解されない</strong>ため、受容体がアセチルコリンに正常に応答できなくなり（一時的な過剰刺激のあと遮断され）、<strong>シナプス伝達を遮断</strong>して昆虫を麻痺・致死させます。（哺乳類の受容体への結合はずっと弱いものの、ミツバチなどの花粉媒介者への影響が問題となっています。）</li>" +
           "<li><strong>コカイン (cocaine, 覚醒剤)：</strong>神経伝達物質<strong>ドーパミン (dopamine)</strong> を使う脳のシナプスで、コカインはシナプス前膜にある<strong>ドーパミン再取り込み輸送体 (reuptake transporters) に結合して阻害</strong>します。ドーパミンがシナプス間隙から回収されなくなるため、間隙に蓄積してシナプス後受容体に結合し続け、<strong>シナプス後細胞の刺激を延長・増強</strong>します。</li></ul>",
           "<p><strong>外源性化學物質 (exogenous chemicals)</strong> 來自體外（例如殺蟲劑、毒素和藥物），可透過作用於受體、酶或再攝取轉運體來干擾突觸傳遞。你必須掌握兩個指定例子：</p>" +
-          "<ul><li><strong>新菸鹼類殺蟲劑 (neonicotinoids)：</strong>這類殺蟲劑會<strong>不可逆地結合</strong>到昆蟲突觸後膜上的<strong>乙酰膽鹼受體</strong>。由於<strong>乙酰膽鹼酯酶無法將其分解</strong>，受體在短暫過度刺激後便失去反應並被佔據，導致正常乙酰膽鹼無法發揮作用，<strong>阻斷突觸傳遞</strong>，使昆蟲癱瘓死亡。（它們對脊椎動物受體的親和力低得多，但對蜜蜂等授粉昆蟲構成嚴重威脅。）</li>" +
+          "<ul><li><strong>新菸鹼類殺蟲劑 (neonicotinoids)：</strong>這類殺蟲劑會<strong>不可逆地結合</strong>到昆蟲突觸後膜上的<strong>乙醯膽鹼受體</strong>。由於<strong>乙醯膽鹼酯酶無法將其分解</strong>，受體在短暫過度刺激後便失去反應並被佔據，導致正常乙醯膽鹼無法發揮作用，<strong>阻斷突觸傳遞</strong>，使昆蟲癱瘓死亡。（它們對脊椎動物受體的親和力低得多，但對蜜蜂等授粉昆蟲構成嚴重威脅。）</li>" +
           "<li><strong>可卡因 (cocaine)：</strong>在腦部使用神經遞質<strong>多巴胺 (dopamine)</strong> 的突觸中，可卡因會結合並<strong>阻斷突觸前膜上的多巴胺再攝取轉運體</strong>。多巴胺無法被快速回收入突觸前神經元，因而留在突觸間隙並持續結合突觸後受體，<strong>延長並增強突觸後刺激</strong>。</li></ul>"
         ),
         examTip: L(
           "Name the exact molecular target for each chemical: neonicotinoids bind irreversibly to insect acetylcholine receptors (blocking transmission); cocaine blocks dopamine reuptake transporters (prolonging stimulation).",
           "それぞれの標的分子を正確に：ネオニコチノイド＝昆虫のアセチルコリン受容体に不可逆的結合（伝達遮断）、コカイン＝ドーパミン再取り込み輸送体を阻害（刺激延長）。",
-          "準確指出每種化學物質的作用目標：新菸鹼類殺蟲劑＝不可逆結合昆蟲乙酰膽鹼受體（阻斷傳遞）；可卡因＝阻斷多巴胺再攝取轉運體（延長刺激）。"
+          "準確指出每種化學物質的作用目標：新菸鹼類殺蟲劑＝不可逆結合昆蟲乙醯膽鹼受體（阻斷傳遞）；可卡因＝阻斷多巴胺再攝取轉運體（延長刺激）。"
         )
       },
       {
@@ -641,7 +641,7 @@
       {
         ahl: false,
         term: L("excitatory postsynaptic potential (EPSP)", "興奮性シナプス後電位 (EPSP)", "興奮性突觸後電位 (EPSP)"),
-        def: L("A local depolarisation of the postsynaptic membrane (e.g. caused by acetylcholine opening Na⁺ channels), moving the potential closer to threshold.", "アセチルコリンが Na⁺ チャネルを開くことなどで生じるシナプス後膜の局所的な脱分極で、膜電位を閾値に近づける。", "突觸後膜的局部去極化（例如乙酰膽鹼打開 Na⁺ 通道所致），使膜電位更接近閾值。")
+        def: L("A local depolarisation of the postsynaptic membrane (e.g. caused by acetylcholine opening Na⁺ channels), moving the potential closer to threshold.", "アセチルコリンが Na⁺ チャネルを開くことなどで生じるシナプス後膜の局所的な脱分極で、膜電位を閾値に近づける。", "突觸後膜的局部去極化（例如乙醯膽鹼打開 Na⁺ 通道所致），使膜電位更接近閾值。")
       },
       {
         ahl: true,
@@ -743,12 +743,12 @@
         wrong: L(
           "Every time acetylcholine is released at a synapse, the postsynaptic neuron must fire an action potential.",
           "シナプスでアセチルコリンが放出されれば、必ずシナプス後ニューロンに活動電位が起きる。",
-          "每次突觸釋出乙酰膽鹼，突觸後神經元就一定會發放動作電位。"
+          "每次突觸釋出乙醯膽鹼，突觸後神經元就一定會發放動作電位。"
         ),
         right: L(
           "Acetylcholine produces a local EPSP, which only triggers a postsynaptic action potential if summation of all EPSPs and IPSPs brings the axon hillock to threshold (−55 mV); acetylcholinesterase also breaks ACh down quickly.",
           "アセチルコリンがつくるのは局所的な EPSP であり、すべての EPSP と IPSP の加重が軸索小丘で閾値 (−55 mV) に達したときにだけ活動電位が生じます。ACh は速やかに分解もされます。",
-          "乙酰膽鹼只引起局部 EPSP，必須經所有 EPSP 與 IPSP 總和後在軸突丘達到閾值 (−55 mV)，才會觸發動作電位；且 ACh 會迅速被分解。"
+          "乙醯膽鹼只引起局部 EPSP，必須經所有 EPSP 與 IPSP 總和後在軸突丘達到閾值 (−55 mV)，才會觸發動作電位；且 ACh 會迅速被分解。"
         )
       }
     ],
@@ -795,7 +795,7 @@
         why: L(
           "Motor neurons stimulate skeletal muscle fibres across neuromuscular junctions (acetylcholine synapses) to trigger contraction.",
           "運動ニューロンは神経筋接合部（アセチルコリン作動性シナプス）を介して骨格筋繊維を刺激し、収縮を起こします。",
-          "運動神經元透過神經肌肉接合處（乙酰膽鹼突觸）刺激骨骼肌纖維以觸發收縮。"
+          "運動神經元透過神經肌肉接合處（乙醯膽鹼突觸）刺激骨骼肌纖維以觸發收縮。"
         )
       },
       {
@@ -890,7 +890,7 @@
           "<tr><td>Giant squid axon</td><td>Absent</td><td>500</td><td>25</td></tr>" +
           "<tr><td>Mammalian motor axon</td><td>Present</td><td>12</td><td>95</td></tr></table><p><em>(illustrative data)</em></p>",
           "<table><tr><th>軸索</th><th>髄鞘</th><th>直径 (µm)</th><th>伝導速度 (m s<sup>−1</sup>)</th></tr>" +
-          "<tr><td>ダイオウイカ軸索</td><td>なし</td><td>500</td><td>25</td></tr>" +
+          "<tr><td>イカ軸索</td><td>なし</td><td>500</td><td>25</td></tr>" +
           "<tr><td>哺乳類運動軸索</td><td>あり</td><td>12</td><td>95</td></tr></table><p><em>(説明用データ)</em></p>",
           "<table><tr><th>軸突</th><th>髓鞘</th><th>直徑 (µm)</th><th>衝動速度 (m s<sup>−1</sup>)</th></tr>" +
           "<tr><td>巨型烏賊軸突</td><td>無</td><td>500</td><td>25</td></tr>" +
@@ -903,12 +903,12 @@
         ),
         markscheme: [
           L("The mammalian axon is much narrower (12 µm vs 500 µm) yet conducts nearly four times faster (95 vs 25 m s⁻¹)", "哺乳類の軸索はずっと細い（12 µm 対 500 µm）にもかかわらず、約4倍速く伝導する（95 対 25 m s⁻¹）", "哺乳動物軸突細小得多（12 µm 對 500 µm），但傳導速度快接近四倍（95 對 25 m s⁻¹）"),
-          L("The giant squid axon has no myelin sheath, so it relies on its huge diameter to decrease internal resistance to ion movement", "ダイオウイカの軸索は髄鞘がないため、巨大な直径によってイオン移動の内部抵抗を減らしている", "巨型烏賊軸突沒有髓鞘，靠極大的直徑減低離子移動的內部電阻"),
+          L("The giant squid axon has no myelin sheath, so it relies on its huge diameter to decrease internal resistance to ion movement", "イカの軸索は髄鞘がないため、巨大な直径によってイオン移動の内部抵抗を減らしている", "巨型烏賊軸突沒有髓鞘，靠極大的直徑減低離子移動的內部電阻"),
           L("The mammalian axon has a myelin sheath that insulates the fibre and dramatically increases impulse speed", "哺乳類の軸索には繊維を絶縁する髄鞘があり、伝導速度を大幅に高めている", "哺乳動物軸突有髓鞘將神經纖維絕緣，大幅提高衝動傳導速度")
         ],
         modelAnswer: L(
           "Although the mammalian motor axon is over 40 times narrower than the giant squid axon (12 µm vs 500 µm), its conduction speed is nearly four times greater (95 m s⁻¹ vs 25 m s⁻¹). The unmyelinated squid axon gains speed because its large diameter lowers internal resistance, whereas the mammalian axon achieves much faster conduction using an insulating myelin sheath.",
-          "哺乳類の運動軸索はダイオウイカの軸索より40倍以上細い（12 µm 対 500 µm）のに、伝導速度は約4倍速い（95 m s⁻¹ 対 25 m s⁻¹）。無髄のイカ軸索は大きな直径で内部抵抗を下げて高速化しており、哺乳類の軸索は絶縁性の髄鞘によってさらに速い伝導を実現しています。",
+          "哺乳類の運動軸索はイカの軸索より40倍以上細い（12 µm 対 500 µm）のに、伝導速度は約4倍速い（95 m s⁻¹ 対 25 m s⁻¹）。無髄のイカ軸索は大きな直径で内部抵抗を下げて高速化しており、哺乳類の軸索は絶縁性の髄鞘によってさらに速い伝導を実現しています。",
           "雖然哺乳動物運動軸突比巨型烏賊軸突幼超過 40 倍（12 µm 對 500 µm），但傳導速度卻快接近四倍（95 m s⁻¹ 對 25 m s⁻¹）。無髓烏賊軸突靠大直徑減低內部電阻來加速，而哺乳動物軸突則藉絕緣的髓鞘達到更快的傳導速度。"
         )
       },
@@ -922,13 +922,13 @@
         stem: L(
           "Put the events of excitatory synaptic transmission using acetylcholine (ACh) in the correct sequence.",
           "アセチルコリン (ACh) を用いる興奮性シナプス伝達の出来事を正しい順に並べよ。",
-          "將使用乙酰膽鹼 (ACh) 的興奮性突觸傳遞過程按正確次序排列。"
+          "將使用乙醯膽鹼 (ACh) 的興奮性突觸傳遞過程按正確次序排列。"
         ),
         items: [
           L("An action potential arrives at the presynaptic membrane, opening voltage-gated Ca²⁺ channels.", "活動電位がシナプス前膜に届き、電位依存性 Ca²⁺ チャネルが開く。", "動作電位到達突觸前膜，打開電壓門控 Ca²⁺ 通道。"),
           L("Ca²⁺ ions diffuse into the presynaptic terminal.", "Ca²⁺ イオンがシナプス前末端へ拡散して入る。", "Ca²⁺ 離子擴散進入突觸前末梢。"),
-          L("Synaptic vesicles fuse with the presynaptic membrane by exocytosis, releasing acetylcholine.", "シナプス小胞が開口分泌でシナプス前膜と融合し、アセチルコリンを放出する。", "突觸囊泡以胞吐作用與突觸前膜融合，釋出乙酰膽鹼。"),
-          L("Acetylcholine diffuses across the synaptic cleft and binds to postsynaptic receptors.", "アセチルコリンがシナプス間隙を拡散し、シナプス後受容体に結合する。", "乙酰膽鹼擴散橫過突觸間隙並結合突觸後受體。"),
+          L("Synaptic vesicles fuse with the presynaptic membrane by exocytosis, releasing acetylcholine.", "シナプス小胞が開口分泌でシナプス前膜と融合し、アセチルコリンを放出する。", "突觸囊泡以胞吐作用與突觸前膜融合，釋出乙醯膽鹼。"),
+          L("Acetylcholine diffuses across the synaptic cleft and binds to postsynaptic receptors.", "アセチルコリンがシナプス間隙を拡散し、シナプス後受容体に結合する。", "乙醯膽鹼擴散橫過突觸間隙並結合突觸後受體。"),
           L("Na⁺ channels open, allowing Na⁺ to enter and depolarise the postsynaptic membrane (EPSP).", "Na⁺ チャネルが開いて Na⁺ が流入し、シナプス後膜を脱分極させる (EPSP)。", "Na⁺ 通道打開，讓 Na⁺ 流入並使突觸後膜去極化 (EPSP)。")
         ],
         explanation: L(
@@ -947,11 +947,11 @@
         stem: L(
           "An experimental inhibitor completely blocks the enzyme acetylcholinesterase inside a synaptic cleft. What is the immediate effect on the postsynaptic cell when acetylcholine is released?",
           "実験用の阻害剤がシナプス間隙内の酵素アセチルコリンエステラーゼを完全に阻害した。アセチルコリンが放出されたとき、シナプス後細胞にすぐ起こる影響はどれか。",
-          "一種實驗抑制劑完全阻斷了突觸間隙內的乙酰膽鹼酯酶。當乙酰膽鹼釋出時，對突觸後細胞有何即時影響？"
+          "一種實驗抑制劑完全阻斷了突觸間隙內的乙醯膽鹼酯酶。當乙醯膽鹼釋出時，對突觸後細胞有何即時影響？"
         ),
         options: [
-          L("Acetylcholine cannot be released from presynaptic vesicles.", "シナプス前小胞からアセチルコリンを放出できなくなる。", "突觸前囊泡無法釋出乙酰膽鹼。"),
-          L("Acetylcholine remains bound to postsynaptic receptors, causing prolonged depolarisation / stimulation.", "アセチルコリンがシナプス後受容体に留まり、脱分極・刺激が持続する。", "乙酰膽鹼留在突觸後受體上，引起持續的去極化／刺激。"),
+          L("Acetylcholine cannot be released from presynaptic vesicles.", "シナプス前小胞からアセチルコリンを放出できなくなる。", "突觸前囊泡無法釋出乙醯膽鹼。"),
+          L("Acetylcholine remains bound to postsynaptic receptors, causing prolonged depolarisation / stimulation.", "アセチルコリンがシナプス後受容体に留まり、脱分極・刺激が持続する。", "乙醯膽鹼留在突觸後受體上，引起持續的去極化／刺激。"),
           L("Voltage-gated Ca²⁺ channels remain permanently closed.", "電位依存性 Ca²⁺ チャネルが閉じたままになる。", "電壓門控 Ca²⁺ 通道永久保持關閉。"),
           L("Chloride ions flood into the postsynaptic cell, causing hyperpolarisation.", "塩化物イオンがシナプス後細胞へ大量に流入し、過分極が起きる。", "氯離子大量流入突觸後細胞，引起超極化。")
         ],
@@ -959,7 +959,7 @@
         explanation: L(
           "Acetylcholinesterase breaks down acetylcholine to terminate the signal. Blocking it leaves acetylcholine in the cleft, keeping Na⁺ channels open and prolonging stimulation. Release (A) and Ca²⁺ entry (C) occur upstream before acetylcholinesterase acts, and D describes an inhibitory Cl⁻ response.",
           "アセチルコリンエステラーゼはアセチルコリンを分解して信号を止める酵素です。阻害されると ACh が残り続け、Na⁺ チャネルが開いたままになり刺激が続きます。A・C は放出側の過程であり、D は抑制性シナプスの反応です。",
-          "乙酰膽鹼酯酶負責分解乙酰膽鹼以終止訊號。抑制該酶會使 ACh 留在間隙，令 Na⁺ 通道持續打開並延長刺激。A 和 C 發生在釋放前，D 則是抑制性 Cl⁻ 反應。"
+          "乙醯膽鹼酯酶負責分解乙醯膽鹼以終止訊號。抑制該酶會使 ACh 留在間隙，令 Na⁺ 通道持續打開並延長刺激。A 和 C 發生在釋放前，D 則是抑制性 Cl⁻ 反應。"
         )
       },
       {
@@ -1013,14 +1013,14 @@
             right: L("Lets Ca²⁺ enter the presynaptic terminal to trigger vesicle exocytosis", "シナプス前末端へ Ca²⁺ を流入させ小胞の開口分泌を引き起こす", "讓 Ca²⁺ 進入突觸前末梢以觸發囊泡胞吐作用")
           },
           {
-            left: L("Acetylcholinesterase", "アセチルコリンエステラーゼ", "乙酰膽鹼酯酶"),
-            right: L("Breaks down acetylcholine in the synaptic cleft to stop stimulation", "シナプス間隙でアセチルコリンを分解し刺激を終わらせる", "在突觸間隙中分解乙酰膽鹼以終止刺激")
+            left: L("Acetylcholinesterase", "アセチルコリンエステラーゼ", "乙醯膽鹼酯酶"),
+            right: L("Breaks down acetylcholine in the synaptic cleft to stop stimulation", "シナプス間隙でアセチルコリンを分解し刺激を終わらせる", "在突觸間隙中分解乙醯膽鹼以終止刺激")
           }
         ],
         explanation: L(
           "The Na⁺/K⁺ pump maintains resting gradients using ATP; myelin insulates axons to speed up conduction; presynaptic Ca²⁺ entry triggers neurotransmitter exocytosis; acetylcholinesterase clears ACh from the cleft.",
           "Na⁺/K⁺ ポンプは ATP で静止時の勾配を保ち、髄鞘は軸索を絶縁して速度を高め、Ca²⁺ 流入は開口分泌を促し、アセチルコリンエステラーゼは ACh を分解します。",
-          "鈉鉀泵藉 ATP 維持靜息梯度；髓鞘絕緣軸突以加速傳導；Ca²⁺ 流入觸發囊泡胞吐；乙酰膽鹼酯酶清除間隙中的 ACh。"
+          "鈉鉀泵藉 ATP 維持靜息梯度；髓鞘絕緣軸突以加速傳導；Ca²⁺ 流入觸發囊泡胞吐；乙醯膽鹼酯酶清除間隙中的 ACh。"
         )
       },
       {
@@ -1138,16 +1138,16 @@
           "以下哪些敍述準確描述新菸鹼類殺蟲劑和可卡因在突觸的作用？選出所有適用項目。"
         ),
         options: [
-          L("Neonicotinoids bind irreversibly to acetylcholine receptors in insects.", "ネオニコチノイドは昆虫のアセチルコリン受容体に不可逆的に結合する。", "新菸鹼類殺蟲劑不可逆地結合昆蟲的乙酰膽鹼受體。"),
-          L("Neonicotinoids cannot be broken down by acetylcholinesterase, ultimately blocking synaptic transmission in insects.", "ネオニコチノイドはアセチルコリンエステラーゼで分解されず、最終的に昆虫のシナプス伝達を遮断する。", "乙酰膽鹼酯酶無法分解新菸鹼類殺蟲劑，最終阻斷昆蟲的突觸傳遞。"),
+          L("Neonicotinoids bind irreversibly to acetylcholine receptors in insects.", "ネオニコチノイドは昆虫のアセチルコリン受容体に不可逆的に結合する。", "新菸鹼類殺蟲劑不可逆地結合昆蟲的乙醯膽鹼受體。"),
+          L("Neonicotinoids cannot be broken down by acetylcholinesterase, ultimately blocking synaptic transmission in insects.", "ネオニコチノイドはアセチルコリンエステラーゼで分解されず、最終的に昆虫のシナプス伝達を遮断する。", "乙醯膽鹼酯酶無法分解新菸鹼類殺蟲劑，最終阻斷昆蟲的突觸傳遞。"),
           L("Cocaine blocks dopamine reuptake transporters on presynaptic membranes, prolonging postsynaptic stimulation.", "コカインはシナプス前膜のドーパミン再取り込み輸送体を阻害し、シナプス後細胞の刺激を延長させる。", "可卡因阻斷突觸前膜上的多巴胺再攝取轉運體，延長突觸後刺激。"),
-          L("Cocaine irreversibly destroys acetylcholinesterase inside motor neuron synapses.", "コカインは運動ニューロンのシナプス内にあるアセチルコリンエステラーゼを不可逆的に破壊する。", "可卡因不可逆地破壞運動神經元突觸內的乙酰膽鹼酯酶。")
+          L("Cocaine irreversibly destroys acetylcholinesterase inside motor neuron synapses.", "コカインは運動ニューロンのシナプス内にあるアセチルコリンエステラーゼを不可逆的に破壊する。", "可卡因不可逆地破壞運動神經元突觸內的乙醯膽鹼酯酶。")
         ],
         answer: [0, 1, 2],
         explanation: L(
           "Neonicotinoids bind irreversibly to insect acetylcholine receptors and resist breakdown by acetylcholinesterase, blocking normal transmission and causing paralysis. Cocaine blocks dopamine reuptake transporters so dopamine persists in the cleft, prolonging stimulation. D is false because cocaine targets dopamine reuptake transporters, not acetylcholinesterase.",
           "ネオニコチノイドは昆虫の ACh 受容体に不可逆的に結合して分解されないため、最終的にシナプス伝達を遮断します。コカインはドーパミン再取り込み輸送体を阻害して間隙にドーパミンを留め、刺激を延長します。D はコカインの標的が誤っています。",
-          "新菸鹼類殺蟲劑不可逆結合昆蟲乙酰膽鹼受體且不被乙酰膽鹼酯酶分解，最終阻斷突觸傳遞。可卡因阻斷多巴胺再攝取轉運體，使多巴胺留在間隙並延長刺激。D 錯把可卡因的作用目標說成乙酰膽鹼酯酶。"
+          "新菸鹼類殺蟲劑不可逆結合昆蟲乙醯膽鹼受體且不被乙醯膽鹼酯酶分解，最終阻斷突觸傳遞。可卡因阻斷多巴胺再攝取轉運體，使多巴胺留在間隙並延長刺激。D 錯把可卡因的作用目標說成乙醯膽鹼酯酶。"
         )
       },
       {
@@ -1217,7 +1217,7 @@
           L("Each individual cortical neuron contains a tiny version of conscious awareness.", "大脳皮質の1個1個のニューロンの中に小さな意識が備わっているから。", "大腦皮層每個單獨的神經元都包含微型的意識。"),
           L("Consciousness arises from the complex interactions of networks of individual neurons in the brain and cannot be reduced to single neurons.", "意識は脳内の多数のニューロンの相互作用から生じる性質であり、単一のニューロンには還元できないから。", "意識源自腦內大量神經元網絡的複雜相互作用，無法簡化還原至單一神經元。"),
           L("Consciousness is produced only when myelin sheaths wrap around spinal motor neurons.", "意識は脊髄の運動ニューロンに髄鞘が形成されたときにのみ生じるから。", "意識只在脊髓運動神經元形成髓鞘時才會產生。"),
-          L("Consciousness occurs when acetylcholinesterase is inactivated across all synapses.", "意識はすべてのシナプスでアセチルコリンエステラーゼが失活したときに生じるから。", "意識在所有突觸的乙酰膽鹼酯酶失活時出現。")
+          L("Consciousness occurs when acetylcholinesterase is inactivated across all synapses.", "意識はすべてのシナプスでアセチルコリンエステラーゼが失活したときに生じるから。", "意識在所有突觸的乙醯膽鹼酯酶失活時出現。")
         ],
         answer: 1,
         explanation: L(
