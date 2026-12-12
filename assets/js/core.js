@@ -1,4 +1,4 @@
-/* IB Biology A & B — core: registry, i18n, router, renderers, quiz engine.
+/* IB Biology — core: registry, i18n, router, renderers, quiz engine.
    No framework, no build, works from file://. See SPEC.md and the "Shell notes" section. */
 (function () {
   'use strict';
@@ -13,13 +13,15 @@
     { id: 'ko', label: '한국어', html: 'ko' }
   ];
   var REPO = 'https://github.com/bennyng1029/2028-IBBiology-HL';
-  var SITE = 'IB Biology A & B';
+  var SITE = 'IB Biology';
   var SITE_URL = 'https://bennyng1029.github.io/2028-IBBiology-HL/';
   var LEVEL_SCALE = { 1: 'nm', 2: 'µm', 3: 'mm – m', 4: 'm – km' };
 
   /* Fixed outline of the IB guide, so the map is complete even before every topic file is loaded. */
-  function sk(id, theme, ahlOnly, en, ja, zh) {
-    return { id: id, slug: id.toLowerCase().replace('.', '-'), theme: theme, level: Number(id.charAt(1)), ahlOnly: ahlOnly, title: { en: en, ja: ja, zh: zh } };
+  function sk(id, theme, ahlOnly, en, ja, zh, ko) {
+    var title = { en: en, ja: ja, zh: zh };
+    if (ko) title.ko = ko;
+    return { id: id, slug: id.toLowerCase().replace('.', '-'), theme: theme, level: Number(id.charAt(1)), ahlOnly: ahlOnly, title: title };
   }
   var SKELETON = [
     sk('A1.1', 'A', false, 'Water', '水', '水'),
@@ -40,7 +42,28 @@
     sk('B3.2', 'B', false, 'Transport', '輸送', '運輸'),
     sk('B3.3', 'B', true, 'Muscle and motility', '筋肉と運動', '肌肉與運動'),
     sk('B4.1', 'B', false, 'Adaptation to the environment', '環境への適応', '對環境的適應'),
-    sk('B4.2', 'B', false, 'Ecological niches', '生態的地位', '生態位')
+    sk('B4.2', 'B', false, 'Ecological niches', '生態的地位', '生態位'),
+    sk('C1.1', 'C', false, 'Enzymes and metabolism', '酵素と代謝', '酶與代謝', '효소와 대사'),
+    sk('C1.2', 'C', false, 'Cell respiration', '細胞呼吸', '細胞呼吸', '세포 호흡'),
+    sk('C1.3', 'C', false, 'Photosynthesis', '光合成', '光合作用', '광합성'),
+    sk('C2.1', 'C', true, 'Chemical signalling', '化学的シグナル伝達', '化學訊號傳遞', '화학적 신호 전달'),
+    sk('C2.2', 'C', false, 'Neural signalling', '神経シグナル伝達', '神經訊號傳遞', '신경 신호 전달'),
+    sk('C3.1', 'C', false, 'Integration of body systems', '体内のシステムの統合', '身體系統的整合', '체내 기관계의 통합'),
+    sk('C3.2', 'C', false, 'Defence against disease', '病気に対する防御', '防禦疾病', '질병에 대한 방어'),
+    sk('C4.1', 'C', false, 'Populations and communities', '個体群と群集', '種群與群落', '개체군과 군집'),
+    sk('C4.2', 'C', false, 'Transfers of energy and matter', 'エネルギーと物質の移動', '能量與物質的轉移', '에너지와 물질의 이동'),
+    sk('D1.1', 'D', false, 'DNA replication', 'DNA複製', 'DNA 複製', 'DNA 복제'),
+    sk('D1.2', 'D', false, 'Protein synthesis', 'タンパク質合成', '蛋白質合成', '단백질 합성'),
+    sk('D1.3', 'D', false, 'Mutation and gene editing', '突然変異と遺伝子編集', '突變與基因編輯', '돌연변이와 유전자 편집'),
+    sk('D2.1', 'D', false, 'Cell and nuclear division', '細胞分裂と核分裂', '細胞與核分裂', '세포와 핵분열'),
+    sk('D2.2', 'D', true, 'Gene expression', '遺伝子発現', '基因表現', '유전자 발현'),
+    sk('D2.3', 'D', false, 'Water potential', '水ポテンシャル', '水勢', '수분 퍼텐셜'),
+    sk('D3.1', 'D', false, 'Reproduction', '生殖', '生殖', '생식'),
+    sk('D3.2', 'D', false, 'Inheritance', '遺伝', '遺傳', '유전'),
+    sk('D3.3', 'D', false, 'Homeostasis', '恒常性', '體內平衡', '항상성'),
+    sk('D4.1', 'D', false, 'Natural selection', '自然選択', '自然選擇', '자연 선택'),
+    sk('D4.2', 'D', false, 'Stability and change', '安定性と変化', '穩定性與變化', '안정성과 변화'),
+    sk('D4.3', 'D', false, 'Climate change', '気候変動', '氣候變化', '기후 변화')
   ];
   var ORDER = SKELETON.map(function (s) { return s.slug; });
 
@@ -79,7 +102,8 @@
     return o[IB.lang] || o.en || '';
   }
   var KO_FILES = ['a1-1','a1-2','a2-1','a2-2','a2-3','a3-1','a3-2','a4-1','a4-2','b1-1','b1-2','b2-1','b2-2','b2-3','b3-1','b3-2','b3-3','b4-1','b4-2',
-    'lab-protein','lab-molecules','lab-cells','lab-transport','lab-body','lab-evolution','lab-ecology'];
+    'c1-1','c1-2','c1-3','c2-1','c2-2','c3-1','c3-2','c4-1','c4-2',
+    'lab-protein','lab-molecules','lab-cells','lab-transport','lab-body','lab-evolution','lab-ecology','lab-metabolism','lab-signalling','lab-ecosystems'];
   var koPromise = null;
   function ensureKo() {
     if (!koPromise) koPromise = Promise.all(KO_FILES.map(function (f) {
@@ -211,6 +235,7 @@
       if (window.console) console.error('Widget "' + name + '" failed', err);
       el.innerHTML = '';
       el.className += ' widget-missing';
+      el.setAttribute('data-error', err && err.message ? err.message : String(err));
       el.appendChild(h('p', { text: ui('widgetError') }));
     }
   }
@@ -230,7 +255,7 @@
     var mount = doc.getElementById('site-header');
     if (!mount) return;
     var openMenu = mount.querySelector('.site-header.is-open') ? true : false;
-    var groups = ['A', 'B'].map(function (th) {
+    var groups = ['A', 'B', 'C', 'D'].map(function (th) {
       var items = SKELETON.filter(function (s) { return s.theme === th; }).map(function (s) {
         var m = metaFor(s), inner = '<span class="site-nav__num">' + esc(m.id) + '</span><span class="site-nav__name">' + esc(t(m.title)) + '</span>' + (m.ahlOnly ? ' <span class="badge badge--ahl" title="' + esc(ui('ahlLong')) + '">' + ui('ahl') + '</span>' : '');
         if (!m.topic) return '<li><span class="navgroup__soon" aria-disabled="true">' + inner + '<span class="badge navgroup__tag">' + esc(ui('soon')) + '</span></span></li>';
@@ -251,7 +276,7 @@
     mount.innerHTML =
       '<a class="skip-link" href="#main">' + esc(ui('skip')) + '</a>' +
       '<header class="site-header' + (openMenu ? ' is-open' : '') + '"><div class="site-header__bar wrap">' +
-      '<a class="wordmark" href="#home"><span class="wordmark__cell" aria-hidden="true"><b>A</b><b>B</b></span><span>' + esc(SITE) + '</span></a>' +
+      '<a class="wordmark" href="#home"><span class="wordmark__cell" aria-hidden="true"><b>A</b><b>B</b><b>C</b><b>D</b></span><span>' + esc(SITE) + '</span></a>' +
       '<button class="btn btn--small nav-toggle" type="button" aria-expanded="' + openMenu + '" aria-controls="header-panel">' + esc(ui(openMenu ? 'close' : 'menu')) + '</button>' +
       '<div class="site-header__panel" id="header-panel"><nav class="site-nav" aria-label="' + esc(ui('navTopics')) + '"><ul class="site-nav__list">' +
       groups + labsGroup + link('practice', 'navPractice') + link('glossary', 'navGlossary') + link('about', 'navAbout') +
@@ -262,7 +287,7 @@
       '<select class="select lang-select" id="lang-select" aria-label="Language / 言語 / 語言 / 언어">' + langOpts + '</select>' +
       '<button class="icon-btn share-btn" type="button" aria-label="' + esc(ui('share')) + '" title="' + esc(ui('share')) + '">' + ICON.share + '</button>' +
       '<button class="icon-btn theme-toggle" type="button" aria-label="' + esc(ui('switchTheme')) + '" title="' + esc(ui('switchTheme')) + '">' + ICON.theme + '</button>' +
-      '</div></div></div><div class="stain" aria-hidden="true"><i></i><i></i></div></header>';
+      '</div></div></div><div class="stain" aria-hidden="true"><i></i><i></i><i></i><i></i></div></header>';
 
     var header = mount.querySelector('.site-header');
     var toggle = mount.querySelector('.nav-toggle');
@@ -425,7 +450,7 @@
     var intro = h('section', { class: 'intro wrap', 'aria-labelledby': 'intro-title' }, [
       h('div', null, [
         h('p', { class: 'eyebrow', text: ui('homeEyebrow') }),
-        h('h1', { id: 'intro-title', html: 'IB Biology <span class="a">A</span> &amp; <span class="b">B</span>' }),
+        h('h1', { id: 'intro-title', html: 'IB Biology <span class="a">A</span> · <span class="b">B</span> · <span class="c">C</span> · <span class="d">D</span>' }),
         h('p', { class: 'lede', text: ui('homeLead') })
       ]),
       h('dl', { class: 'facts' }, [
@@ -455,7 +480,7 @@
     var mapSec = h('section', { class: 'wrap band-section', 'aria-labelledby': 'map-title' });
     mapSec.appendChild(h('div', { class: 'section-head' }, [h('h2', { id: 'map-title', text: ui('mapTitle') }), h('p', { class: 'muted small', text: ui('mapHint') })]));
     var map = h('div', { class: 'map' });
-    ['A', 'B'].forEach(function (th) {
+    ['A', 'B', 'C', 'D'].forEach(function (th) {
       var panel = h('div', { class: 'theme-panel theme-' + th.toLowerCase() }, [
         h('div', { class: 'theme-panel__head' }, [
           h('span', { class: 'theme-panel__letter', 'aria-hidden': 'true', text: th }),
@@ -525,7 +550,7 @@
     var relLabs = labsFor(m.id);
     if (relLabs.length) {
       txt.appendChild(h('p', { class: 'related-labs' }, [h('span', { class: 'guiding__label', style: 'display:inline;margin:0 0.6rem 0 0', text: ui('labRelated') })].concat(relLabs.map(function (l) {
-        return h('a', { class: 'btn btn--small related-lab', href: '#lab-' + l.id, text: t(l.title) + ' →' });
+        return h('a', { class: 'btn btn--small related-lab', href: '#lab-' + l.id, style: '--rl:' + labColor(l) + ';--rl-soft:' + labSoft(l), text: t(l.title) + ' →' });
       }))));
     }
 
@@ -943,7 +968,7 @@
     }
     var topicOpts = [['all', ui('all')]].concat(IB.topics.filter(function (tp) { return P.theme === 'all' || tp.theme === P.theme; }).map(function (tp) { return [tp.slug, tp.id + ' ' + t(tp.title)]; }));
     var fields = [
-      sel('f-theme', ui('fTheme'), [['all', ui('all')], ['A', 'A · ' + ui('themeA')], ['B', 'B · ' + ui('themeB')]], 'theme'),
+      sel('f-theme', ui('fTheme'), [['all', ui('all')], ['A', 'A · ' + ui('themeA')], ['B', 'B · ' + ui('themeB')], ['C', 'C · ' + ui('themeC')], ['D', 'D · ' + ui('themeD')]], 'theme'),
       sel('f-topic', ui('fTopic'), topicOpts, 'topic')
     ];
     if (IB.level !== 'sl') fields.push(sel('f-lvl', ui('fLevel'), [['all', ui('all')], ['sl', ui('onlySl')], ['ahl', ui('onlyAhl')]], 'lvl'));
@@ -1029,11 +1054,15 @@
   }
 
   /* ---------- LABS ---------- */
-  function themeVar(th) { return th === 'A' ? 'var(--theme-a)' : 'var(--theme-b)'; }
+  function themeVar(th) { var map = { A: 'var(--theme-a)', B: 'var(--theme-b)', C: 'var(--theme-c)', D: 'var(--theme-d)' }; return map[th] || 'var(--accent)'; }
+  function themeSoft(th) { var map = { A: 'var(--theme-a-soft)', B: 'var(--theme-b-soft)', C: 'var(--theme-c-soft)', D: 'var(--theme-d-soft)' }; return map[th] || 'var(--accent-soft)'; }
+  function labThemeKey(lab) { var s = String((lab && lab.theme) || 'B'); return s.length === 1 && 'ABCD'.indexOf(s) >= 0 ? s : ''; }
+  function labColor(lab) { var k = labThemeKey(lab); return k ? themeVar(k) : 'var(--accent)'; }
+  function labSoft(lab) { var k = labThemeKey(lab); return k ? themeSoft(k) : 'var(--accent-soft)'; }
   function labsSorted() { return IB.labs.slice().sort(function (a, b) { return (a.order || 99) - (b.order || 99); }); }
   function labById(id) { return IB.labMap[id] || null; }
   function labsFor(topicId) { return labsSorted().filter(function (l) { return (l.topics || []).indexOf(topicId) >= 0; }); }
-  function refTopicSlug(ref) { var m = /^([AB]\d)\.(\d)/.exec(ref || ''); return m ? slugOf(m[1] + '.' + m[2]) : null; }
+  function refTopicSlug(ref) { var m = /^([ABCD]\d)\.(\d)/.exec(ref || ''); return m ? slugOf(m[1] + '.' + m[2]) : null; }
   function topicTags(ids) {
     return (ids || []).map(function (id) {
       var sl = slugOf(id);
@@ -1041,8 +1070,7 @@
     });
   }
   function labCard(lab) {
-    var th = String(lab.theme || 'B').charAt(0) === 'A' && lab.theme !== 'AB' ? 'A' : 'B';
-    return h('a', { class: 'lab-card', href: '#lab-' + lab.id, style: '--lc:' + (lab.theme === 'AB' ? 'var(--accent)' : themeVar(th)) }, [
+    return h('a', { class: 'lab-card', href: '#lab-' + lab.id, style: '--lc:' + labColor(lab) }, [
       h('span', { class: 'lab-card__top' }, [
         h('span', { class: 'lab-card__topics mono', text: (lab.topics || []).join(' · ') }),
         h('span', { class: 'lab-card__n', text: ui('labSteps', { n: (lab.steps || []).length }) })
@@ -1070,7 +1098,7 @@
     if (!lab) return renderMessage(app, ui('notFound'), ui('notFoundText'));
     var steps = lab.steps || [], total = steps.length;
     var cur = Math.max(0, Math.min(total - 1, step || 0));
-    var wrap = h('div', { class: 'wrap wrap--wide band-section lab-page' });
+    var wrap = h('div', { class: 'wrap wrap--wide band-section lab-page', style: '--lc:' + labColor(lab) });
     app.appendChild(wrap);
     wrap.appendChild(h('p', { class: 'crumb', style: 'padding-top:0' }, h('a', { href: '#labs', text: '← ' + ui('labsAll') })));
     wrap.appendChild(h('p', { class: 'eyebrow' }, [ui('labWord') + ' · ' + (lab.topics || []).join(' · ')]));
