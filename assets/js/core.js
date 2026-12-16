@@ -103,13 +103,69 @@
   }
   var KO_FILES = ['a1-1','a1-2','a2-1','a2-2','a2-3','a3-1','a3-2','a4-1','a4-2','b1-1','b1-2','b2-1','b2-2','b2-3','b3-1','b3-2','b3-3','b4-1','b4-2',
     'c1-1','c1-2','c1-3','c2-1','c2-2','c3-1','c3-2','c4-1','c4-2',
-    'lab-protein','lab-molecules','lab-cells','lab-transport','lab-body','lab-evolution','lab-ecology','lab-metabolism','lab-signalling','lab-ecosystems'];
-  var koPromise = null;
+    'd1-1','d1-2','d1-3','d2-1','d2-2','d2-3','d3-1','d3-2','d3-3','d4-1','d4-2','d4-3',
+    'lab-protein','lab-molecules','lab-cells','lab-transport','lab-body','lab-evolution','lab-ecology','lab-metabolism','lab-signalling','lab-ecosystems',
+    'lab-genetics-molecular','lab-cells-continuity','lab-organisms-continuity','lab-evolution-climate'];
+  var koLoaded = {};
+  var koBgPromise = null;
+  function koPriorityFiles() {
+    var r = parse(), out = [];
+    if (r.name === 'topic') {
+      if (KO_FILES.indexOf(r.slug) >= 0) out.push(r.slug);
+      var topicObj = IB.topicMap[r.slug];
+      if (topicObj) {
+        labsFor(topicObj.id).forEach(function (l) {
+          var lf = 'lab-' + l.id;
+          if (KO_FILES.indexOf(lf) >= 0 && out.indexOf(lf) < 0) out.push(lf);
+        });
+      }
+    } else if (r.name === 'lab' && KO_FILES.indexOf('lab-' + r.id) >= 0) {
+      out.push('lab-' + r.id);
+    } else if (r.name === 'flashcards' && r.slug && KO_FILES.indexOf(r.slug) >= 0) {
+      out.push(r.slug);
+    } else if (r.name === 'labs') {
+      out = KO_FILES.filter(function (f) { return f.indexOf('lab-') === 0; });
+    }
+    return out;
+  }
+  function loadKoFile(f) {
+    if (koLoaded[f]) return Promise.resolve(true);
+    return IB.loadScript('content/i18n/ko/' + f + '.js').then(function () {
+      koLoaded[f] = true; return true;
+    }).catch(function () { return false; });
+  }
+  function loadKoPool(files, limit) {
+    var queue = files.filter(function (f) { return !koLoaded[f]; });
+    if (!queue.length) return Promise.resolve(false);
+    var idx = 0, loadedAny = false;
+    function worker() {
+      if (idx >= queue.length) return Promise.resolve();
+      var f = queue[idx++];
+      return loadKoFile(f).then(function (ok) { if (ok) loadedAny = true; return worker(); });
+    }
+    var workers = [], n = Math.min(limit || 4, queue.length);
+    for (var i = 0; i < n; i++) workers.push(worker());
+    return Promise.all(workers).then(function () { return loadedAny; });
+  }
   function ensureKo() {
-    if (!koPromise) koPromise = Promise.all(KO_FILES.map(function (f) {
-      return IB.loadScript('content/i18n/ko/' + f + '.js').catch(function () { /* missing file: English fallback */ });
-    }));
-    return koPromise;
+    var prio = koPriorityFiles().filter(function (f) { return !koLoaded[f]; });
+    var prioP = prio.length ? loadKoPool(prio, 4) : Promise.resolve(false);
+    return prioP.then(function (prioLoaded) {
+      if (IB.lang === 'ko' && prioLoaded) render(true);
+      if (!koBgPromise) {
+        koBgPromise = loadKoPool(KO_FILES, 4).then(function (bgLoaded) {
+          koBgPromise = null;
+          if (IB.lang === 'ko' && bgLoaded) {
+            var r = parse();
+            var singleFileRoute = (r.name === 'topic' && koLoaded[r.slug]) ||
+              (r.name === 'lab' && koLoaded['lab-' + r.id]) ||
+              (r.name === 'flashcards' && r.slug && koLoaded[r.slug]);
+            if (singleFileRoute) renderHeader(); else render(true);
+          }
+        });
+      }
+      return koBgPromise;
+    });
   }
   function ui(key, vars) {
     var S = IB.UI || {};
@@ -347,7 +403,8 @@
     IB.lang = l;
     store.set('ibbio.lang', l);
     doc.documentElement.setAttribute('lang', LANGS.filter(function (x) { return x.id === l; })[0].html);
-    if (l === 'ko') ensureKo().then(function () { if (IB.lang === 'ko') render(true); }); else render(true);
+    render(true);
+    if (l === 'ko') ensureKo();
   };
   IB.setLevel = function (l) {
     IB.level = l === 'sl' ? 'sl' : 'hl';
@@ -1389,9 +1446,9 @@
     if (IB.level === 'sl') doc.documentElement.setAttribute('data-show', 'sl');
     doc.documentElement.setAttribute('lang', LANGS.filter(function (x) { return x.id === IB.lang; })[0].html);
     loadProgress();
-    window.addEventListener('hashchange', function () { render(false); var m = doc.getElementById('main'); if (m) m.focus({ preventScroll: true }); });
+    window.addEventListener('hashchange', function () { render(false); if (IB.lang === 'ko') ensureKo(); var m = doc.getElementById('main'); if (m) m.focus({ preventScroll: true }); });
     render(false);
-    if (IB.lang === 'ko') ensureKo().then(function () { if (IB.lang === 'ko') render(true); });
+    if (IB.lang === 'ko') ensureKo();
   }
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', init); else init();
 })();

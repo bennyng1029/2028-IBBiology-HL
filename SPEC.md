@@ -9,7 +9,7 @@ A free, static, open-source study site (hosted on GitHub Pages) for students sit
 - **Theme A: Unity and diversity** (`A1.1` … `A4.2`) — live
 - **Theme B: Form and function** (`B1.1` … `B4.2`) — live
 - **Theme C: Interaction and interdependence** (`C1.1` … `C4.2`) — live
-- **Theme D: Continuity and change** (`D1.1` … `D4.3`) — planned (Milestone 2)
+- **Theme D: Continuity and change** (`D1.1` … `D4.3`) — live
 
 SL and AHL (Additional Higher Level) content are both covered and always clearly labelled.
 Special focus: **B1.2 Proteins** gets a dedicated interactive "Protein Lab", alongside theme-wide guided labs (`metabolism`, `signalling`, `ecosystems`, etc.).
@@ -42,15 +42,16 @@ content/topics/<slug>.js      # one subtopic per file, e.g. content/topics/c1-1.
 content/i18n/ko/<name>.js     # Korean translation maps for topics & labs
 docs/syllabus.md              # research: Themes A & B understandings (source of truth)
 docs/syllabus-c.md            # research: Theme C understandings (source of truth)
+docs/syllabus-d.md            # research: Theme D understandings (source of truth)
 docs/assessment.md            # research: exam structure, command terms, question styles
 README.md, LICENSE
 ```
 
-Live topic slugs (28 files, Themes A–C):
+Live topic slugs (40 files, Themes A–D):
 - Theme A (9): `a1-1 a1-2 a2-1 a2-2 a2-3 a3-1 a3-2 a4-1 a4-2`
 - Theme B (10): `b1-1 b1-2 b2-1 b2-2 b2-3 b3-1 b3-2 b3-3 b4-1 b4-2`
 - Theme C (9): `c1-1 c1-2 c1-3 c2-1 c2-2 c3-1 c3-2 c4-1 c4-2`
-- Planned Theme D (12): `d1-1 d1-2 d1-3 d2-1 d2-2 d2-3 d3-1 d3-2 d3-3 d4-1 d4-2 d4-3`
+- Theme D (12): `d1-1 d1-2 d1-3 d2-1 d2-2 d2-3 d3-1 d3-2 d3-3 d4-1 d4-2 d4-3`
 
 No build step. No framework. Must work when `index.html` is opened directly from disk (`file://`) — so **content is loaded by `<script>` tags, not `fetch()`**. No external JS libraries unless pinned from cdnjs and truly needed (prefer none). Google Fonts allowed with system fallbacks.
 
